@@ -36,7 +36,7 @@ export function ApproachSection() {
     <section
       id="approach"
       aria-labelledby="approach-heading"
-      className="relative overflow-hidden bg-[var(--ink-navy)] py-16 text-white md:py-24"
+      className="relative overflow-hidden bg-[var(--ink-navy)] py-10 text-white md:py-20"
     >
       <div aria-hidden="true" className="r2r-navy-glow pointer-events-none absolute inset-0" />
       <Container className="relative z-10">
@@ -62,7 +62,7 @@ export function ApproachSection() {
         </Reveal>
 
         {/* Connected 3-Step Timeline: Horizontal on Desktop, Vertical Stepper on Mobile */}
-        <div className="relative mt-12">
+        <div className="relative mt-7 md:mt-12">
           <div
             ref={lineRef}
             className="pointer-events-none absolute left-6 right-6 top-6 hidden h-px bg-[var(--border-dark)] md:block"
@@ -75,11 +75,11 @@ export function ApproachSection() {
             />
           </div>
 
-          <ol className="relative space-y-8 border-l border-[var(--border-dark)] pl-6 md:grid md:grid-cols-3 md:gap-8 md:space-y-0 md:border-l-0 md:pl-0">
+          <ol className="relative space-y-5 border-l border-[var(--border-dark)] pl-6 md:grid md:grid-cols-3 md:gap-8 md:space-y-0 md:border-l-0 md:pl-0">
             {steps.map((step, index) => (
               <li key={step.number} className="relative">
                 <Reveal delay={index * 0.08}>
-                  <div className="absolute -left-[37px] top-0 flex h-6 w-6 items-center justify-center rounded-full border border-[var(--accent-gold-light)] bg-[var(--ink-navy)] text-[11px] font-bold text-[var(--accent-gold-light)] md:static md:mb-5 md:h-12 md:w-12 md:text-sm">
+                  <div className="absolute -left-[39px] top-0 flex h-7 w-7 items-center justify-center rounded-full border border-[var(--accent-gold-light)] bg-[var(--ink-navy)] text-[13px] font-bold text-[var(--accent-gold-light)] md:static md:mb-5 md:h-12 md:w-12 md:text-sm">
                     {step.number}
                   </div>
 
@@ -95,7 +95,7 @@ export function ApproachSection() {
           </ol>
         </div>
 
-        <div className="mt-12 flex flex-wrap items-center gap-4 border-t border-[var(--border-dark)] pt-8">
+        <div className="mt-7 flex flex-wrap items-center gap-4 border-t border-[var(--border-dark)] pt-6 md:mt-12 md:pt-8">
           <WhatsAppCTA
             location="plan"
             label={ctaLabel}

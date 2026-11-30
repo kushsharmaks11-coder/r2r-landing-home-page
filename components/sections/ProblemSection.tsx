@@ -51,7 +51,7 @@ export function ProblemSection() {
   return (
     <section
       aria-labelledby="problem-heading"
-      className="bg-[var(--bg-paper)] py-16 md:py-24"
+      className="bg-[var(--bg-paper)] py-7 md:py-20"
     >
       <Container>
         {/* Top Heading Block */}
@@ -72,7 +72,7 @@ export function ProblemSection() {
         </div>
 
         {/* Aligned 2-Column Split: 3 Staggered Cards Left / Flush Photo Right */}
-        <div className="mt-8 grid gap-8 lg:mt-10 lg:grid-cols-12 lg:items-stretch lg:gap-10">
+        <div className="mt-6 grid gap-6 lg:mt-10 lg:grid-cols-12 lg:items-stretch lg:gap-10">
           {/* Cards Column */}
           <ul
             ref={listRef}
@@ -104,7 +104,7 @@ export function ProblemSection() {
 
                   <div className="relative z-10 flex flex-col gap-2.5 sm:flex-row sm:items-baseline sm:gap-4">
                     <span
-                      className={`inline-flex w-fit shrink-0 items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.07em] ${meta.pillClass}`}
+                      className={`inline-flex w-fit shrink-0 items-center gap-1.5 rounded-full px-3 py-1 text-[13px] font-bold uppercase tracking-[0.06em] ${meta.pillClass}`}
                     >
                       <StageIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                       <span>{item.stage}</span>
@@ -137,8 +137,9 @@ export function ProblemSection() {
                   alt={image.alt}
                   width={1200}
                   height={800}
+                  loading="lazy"
                   sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="aspect-[16/10] h-full w-full object-cover lg:aspect-auto"
+                  className="aspect-video h-full w-full object-cover lg:aspect-auto"
                 />
               </div>
               <p className="border-t border-[var(--border-light)] bg-white px-4 py-3 font-serif-display text-sm italic font-medium leading-snug text-[var(--accent-laurel)]">
@@ -149,13 +150,13 @@ export function ProblemSection() {
         </div>
 
         {/* Full-Width Stakes Strip with Nudging Bridge Arrow */}
-        <div className="mt-8 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[var(--accent-laurel)]/25 bg-[var(--accent-laurel-soft)]/70 px-6 py-5 sm:mt-10 sm:flex-row sm:items-center sm:px-8">
+        <div className="mt-5 flex flex-col items-start justify-between gap-3 rounded-2xl border border-[var(--accent-laurel)]/25 bg-[var(--accent-laurel-soft)]/70 px-5 py-4 sm:mt-10 sm:flex-row sm:items-center sm:px-8 sm:py-5">
           <p className="max-w-[62ch] font-serif-display text-lg font-medium leading-snug text-[var(--ink-navy)] sm:text-xl">
             {stakesLine}
           </p>
           <a
             href="#difference"
-            className="inline-flex min-h-[44px] shrink-0 items-center gap-1.5 text-sm font-semibold text-[var(--accent-laurel)] underline underline-offset-4 hover:text-[var(--accent-laurel-hover)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-laurel)]"
+            className="inline-flex min-h-[44px] shrink-0 items-center gap-1.5 py-2 text-sm font-semibold text-[var(--accent-laurel)] underline underline-offset-4 hover:text-[var(--accent-laurel-hover)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-laurel)]"
           >
             <span>{bridgeCtaLabel}</span>
             <ArrowDown className="r2r-nudge-arrow h-4 w-4" aria-hidden="true" />

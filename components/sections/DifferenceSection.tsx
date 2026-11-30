@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { siteConfig } from "@/content/site";
 import { Container } from "@/components/shared/Container";
+import { SwipeCarousel } from "@/components/shared/SwipeCarousel";
 
 const CHIP_ICONS = {
   mic: Mic,
@@ -32,11 +33,11 @@ export function DifferenceSection() {
   const { eyebrow, headline, subheadline, onlineFootnote, items } =
     siteConfig.differentiatorsSection;
 
-  const gridRef = useRef<HTMLDivElement>(null);
+  const sectionRef = useRef<HTMLDivElement>(null);
   const [inView, setInView] = useState(false);
 
   useEffect(() => {
-    const el = gridRef.current;
+    const el = sectionRef.current;
     if (!el) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       setInView(true);
@@ -49,7 +50,7 @@ export function DifferenceSection() {
           observer.disconnect();
         }
       },
-      { threshold: 0.12 }
+      { threshold: 0.15 }
     );
     observer.observe(el);
     return () => observer.disconnect();
@@ -59,10 +60,13 @@ export function DifferenceSection() {
     <section
       id="difference"
       aria-labelledby="difference-heading"
-      className="border-y border-[var(--border-light)] bg-[var(--bg-sand)] py-14 md:py-20"
+      className="border-y border-[var(--border-light)] bg-[var(--bg-sand)] py-9 md:py-20"
     >
       <Container>
-        <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <div
+          ref={sectionRef}
+          className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end"
+        >
           <div className="max-w-xl">
             <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-laurel)]">
               {eyebrow}
@@ -82,39 +86,41 @@ export function DifferenceSection() {
             className="grid shrink-0 grid-cols-2 gap-4 rounded-2xl border border-[var(--border-light)] bg-white p-4 shadow-xs sm:gap-6"
           >
             <div>
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
+              <p className="text-[13px] font-semibold uppercase tracking-wide text-[var(--ink-muted)]">
                 Typical hall (50+)
               </p>
-              <div
-                aria-hidden="true"
-                className="mt-2 grid grid-cols-10 gap-1"
-              >
+              <div aria-hidden="true" className="mt-2 grid grid-cols-10 gap-1">
                 {Array.from({ length: 50 }).map((_, idx) => (
                   <span
                     key={idx}
-                    className="h-1.5 w-1.5 rounded-full bg-slate-300"
+                    className={`h-1.5 w-1.5 rounded-full bg-slate-300 transition-opacity duration-500 motion-reduce:transition-none ${
+                      inView && idx >= 15 ? "opacity-35" : "opacity-100"
+                    }`}
+                    style={{
+                      transitionDelay: inView && idx >= 15 ? `${(idx - 15) * 12}ms` : "0ms",
+                    }}
                   />
                 ))}
               </div>
             </div>
 
             <div className="border-l border-[var(--border-light)] pl-4 sm:pl-6">
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-[var(--accent-laurel)]">
+              <p className="text-[13px] font-semibold uppercase tracking-wide text-[var(--accent-laurel)]">
                 R2R Delhi (max 15)
               </p>
               <div aria-hidden="true" className="mt-2 grid grid-cols-5 gap-1.5">
                 {Array.from({ length: 15 }).map((_, idx) => (
                   <span
                     key={idx}
-                    className={`h-2 w-2 rounded-full ${
+                    className={`h-2 w-2 rounded-full transition-transform duration-300 motion-reduce:scale-100 motion-reduce:transition-none ${
                       idx === 7
                         ? "bg-[var(--accent-gold)] ring-2 ring-[var(--accent-gold)]/35"
                         : "bg-[var(--accent-laurel)]"
-                    }`}
+                    } ${inView ? "scale-100" : "scale-75"}`}
                   />
                 ))}
               </div>
-              <p className="mt-1.5 flex items-center gap-1.5 text-[11px] font-semibold text-[var(--ink-navy)]">
+              <p className="mt-2 flex items-center gap-1.5 text-[13px] font-semibold text-[var(--ink-navy)]">
                 <span className="inline-block h-2 w-2 rounded-full bg-[var(--accent-gold)]" />
                 <span>You&apos;re heard every day</span>
               </p>
@@ -122,9 +128,12 @@ export function DifferenceSection() {
           </div>
         </div>
 
-        <div
-          ref={gridRef}
-          className="mt-8 grid gap-6 md:grid-cols-3 lg:mt-10"
+        {/* Reusable Swipe Carousel below 768px / 3-Column Grid on Desktop */}
+        <SwipeCarousel
+          label="Three R2R mentoring commitments"
+          slideLabels={items.map((i) => i.title)}
+          desktopGridClassName="md:grid md:grid-cols-3 md:gap-6"
+          className="mt-7 lg:mt-10"
         >
           {items.map((item, index) => (
             <article
@@ -132,30 +141,30 @@ export function DifferenceSection() {
               style={{
                 transitionDelay: inView ? `${index * 100}ms` : "0ms",
               }}
-              className={`r2r-card-elevated flex flex-col overflow-hidden rounded-2xl border border-[var(--border-light)] bg-white transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-[var(--accent-laurel)]/45 motion-reduce:translate-y-0 motion-reduce:opacity-100 ${
+              className={`r2r-card-elevated flex h-full flex-col overflow-hidden rounded-2xl border border-[var(--border-light)] bg-white transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-[var(--accent-laurel)]/45 motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none ${
                 inView ? "translate-y-0 opacity-100" : "translate-y-3 opacity-95"
               }`}
             >
-              {/* Top 4:3 Real Photo */}
+              {/* Compact 16:9 Photo on Mobile, 4:3 on Desktop */}
               <div className="overflow-hidden border-b border-[var(--border-light)] bg-[var(--ink-navy)]">
                 <Image
                   src={item.image.src}
                   alt={item.image.alt}
                   width={1200}
                   height={900}
-                  sizes="(max-width: 768px) 100vw, 32vw"
-                  className={`aspect-[4/3] w-full object-cover ${item.image.objectPosition}`}
+                  loading="lazy"
+                  sizes="(max-width: 768px) 85vw, 32vw"
+                  className={`aspect-video w-full object-cover md:aspect-[4/3] ${item.image.objectPosition}`}
                 />
               </div>
 
-              {/* Crisp Pain -> Fix Header + 3 Outcome Chips (Zero Paragraphs) */}
               <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
                 <div>
-                  <div className="flex items-center gap-2">
+                  <div className="flex flex-wrap items-center gap-2">
                     <span className="font-serif-display text-lg font-bold text-[var(--accent-laurel)]">
                       {item.number}
                     </span>
-                    <span className="inline-flex items-center rounded-md bg-[#F4E7C5]/85 px-2 py-0.5 text-[11px] font-semibold text-[var(--ink-navy)]">
+                    <span className="inline-flex items-center rounded-md bg-[#F4E7C5]/85 px-2.5 py-0.5 text-[13px] font-semibold text-[var(--ink-navy)]">
                       {item.painFix}
                     </span>
                   </div>
@@ -171,7 +180,7 @@ export function DifferenceSection() {
                     return (
                       <li
                         key={chip.label}
-                        className="flex items-center gap-2 text-sm font-medium text-[var(--ink-body)]"
+                        className="flex items-center gap-2.5 text-sm font-medium text-[var(--ink-body)]"
                       >
                         <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[var(--accent-laurel-soft)] text-[var(--accent-laurel)]">
                           <Icon className="h-3.5 w-3.5" aria-hidden="true" />
@@ -184,11 +193,9 @@ export function DifferenceSection() {
               </div>
             </article>
           ))}
-        </div>
+        </SwipeCarousel>
 
-        <p className="mt-5 text-xs font-medium text-[var(--ink-muted)] sm:text-sm">
-          {onlineFootnote}
-        </p>
+        <p className="mt-4 text-sm font-medium text-[var(--ink-muted)]">{onlineFootnote}</p>
       </Container>
     </section>
   );

@@ -34,19 +34,19 @@ export const siteConfig = {
     callPhoneHref: "tel:+917484058164",
     currentSiteWhatsapp: "+91 81784 68749",
     /**
-     * [TO CONFIRM] Dedicated WhatsApp number connected to R2R's AI chat agent.
+     * TODO: OWNER CONTENT — Dedicated WhatsApp number connected to R2R's AI chat agent.
      * Defaults to the published R2R WhatsApp helpline digits until R2R supplies the AI-agent number.
      */
     whatsappNumber: "918178468749",
     whatsappNumberDisplay: "+91 81784 68749",
     whatsappNumberConfirmed: false,
     whatsappDefaultMessage: "Hi",
-    /** [TO CONFIRM] Replace personal Gmail with brand address e.g. hello@r2rssb.com */
+    /** TODO: OWNER CONTENT — Replace personal Gmail with brand address e.g. hello@r2rssb.com */
     email: "hello@r2rssb.com",
     emailConfirmed: false,
     locationShort: "Patel Nagar, near Patel Nagar Metro Station Gate No. 4, New Delhi",
-    /** [TO CONFIRM] Full street address */
-    fullAddressNote: "Full street address [TO CONFIRM with R2R]",
+    /** TODO: OWNER CONTENT — Full street address */
+    fullAddressNote: "Full street address",
     googleMapsUrl: "https://maps.google.com/?cid=15046473334606419740",
     socials: {
       youtube: "https://www.youtube.com/@r2rssb",
@@ -330,7 +330,9 @@ export const siteConfig = {
         isoDate: "2026-12-04",
         displayLabel: "4 Dec 2026",
         fallbackLabel: "New batch dates announced soon. Ask us on WhatsApp.",
-      } satisfies BatchDateConfig,
+        /** TODO: OWNER CONTENT — optional live seats left text (e.g. "6 seats left"); null hides counter */
+        seatsLeft: null as string | null,
+      },
       /** Confirmed by R2R: ₹12,037 all-inclusive (incl. GST & internet charges) */
       pricing: {
         price: 12037,
@@ -466,14 +468,23 @@ export const siteConfig = {
     ],
   },
 
+  workshopBanner: {
+    headline: "Not ready to join a batch? Start with the free 5-day SSB workshop.",
+    ctaLabel: "Join Free on Graphy",
+    url: "https://r2rssb.graphy.com/courses/Free-SSB-workshop---5-days-live-sessions-67fcd095bdfd8e1efdb18506",
+  },
+
   storiesSection: {
     eyebrow: "Signature Stories",
     headline: "Real aspirants. Real journeys.",
     subheadline: "Quick snapshots from students who broke through—tap any card to read their full story on our blog.",
     blogUrl: "https://r2rssb.com/blog/",
+    /** TODO: OWNER CONTENT — student photos (with consent); set photo: null when unavailable */
     featured: [
       {
         name: "Nitu",
+        photo: null as string | null,
+        photoAlt: null as string | null,
         outcomeTag: "Recommended · 7th attempt",
         historyTag: "4 screen-outs & 3 conference-outs",
         before: "Overthinking TAT & Self Description after repeated setbacks.",
@@ -484,6 +495,8 @@ export const siteConfig = {
       },
       {
         name: "Abhishek",
+        photo: null as string | null,
+        photoAlt: null as string | null,
         outcomeTag: "Recommended · 5th attempt",
         historyTag: "AFCAT 2 2025 · Psychology Batch + 1:1",
         before: "Understood Psych theory, couldn't spot gaps in his own TAT & PI.",
@@ -494,6 +507,8 @@ export const siteConfig = {
       },
       {
         name: "Ankit Dhaka",
+        photo: null as string | null,
+        photoAlt: null as string | null,
         outcomeTag: "Recommended · 7th attempt",
         historyTag: "5 consecutive screen-outs · Gap year",
         before: "Worried how his literature degree and academic gap would land in PI.",
@@ -532,7 +547,7 @@ export const siteConfig = {
     disclaimer:
       "Recommendation decisions are made by the SSB board. Medical fitness and joining are separate processes.",
     ctaPrompt: "Want to understand what you need to work on?",
-    ctaLabel: "Connect with us",
+    ctaLabel: "Get your responses reviewed",
   },
 
   mentorsSection: {
@@ -540,6 +555,11 @@ export const siteConfig = {
     headline: "Mentors who've sat where you're sitting.",
     subheadline:
       "Guidance from recommended candidates who remember what the testing hall feels like.",
+    /** TODO: OWNER CONTENT — optional 60-second YouTube intro video ID from Shashank Rai (hidden when null) */
+    founderVideo: {
+      videoId: null as string | null,
+      title: "How R2R mentors work with each aspirant — Shashank Rai",
+    },
     /** Updated per R2R: only active core mentors (Shashank Rai, Neha Vasishth, Rahul Sharma) with R2R photos */
     mentors: [
       {
@@ -582,23 +602,26 @@ export const siteConfig = {
     eyebrow: "Independent Reviews",
     headline: "5.0 ★ based on 148 Google reviews.",
     googleProfileUrl: "https://maps.google.com/?cid=15046473334606419740",
-    /** Curated top 3 verified Google reviews on r2rssb.com; <=40 words each; no 90% claim */
+    /** TODO: OWNER CONTENT — add verified Google review dates when available; hidden if null */
     reviews: [
       {
         author: "Dipanshu",
         source: "Google review",
+        date: null as string | null,
         excerpt:
           "Had an amazing PPDT session. Got to know about my shortcomings and areas which I need to improve.",
       },
       {
         author: "Kaushal",
         source: "Google review",
+        date: null as string | null,
         excerpt:
           "Before coming here I was confused by misinformation. Here your shortcomings are discussed honestly—connecting major areas with TAT, WAT, SRT and SD made all the difference.",
       },
       {
         author: "Sneha",
         source: "Google review",
+        date: null as string | null,
         excerpt:
           "The environment is learning oriented. They address your individual issues by giving personal one-on-one attention and constructive interview feedback.",
       },

@@ -36,6 +36,70 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+@media (max-width: 767px) {
+  body {
+    padding-bottom: calc(72px + env(safe-area-inset-bottom));
+  }
+}
+
+/* Header glass on pseudo-element so <header> stays free of filter containing-block bugs */
+.r2r-header-glass {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: transparent;
+}
+
+.r2r-header-glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgb(250 248 243 / 0.88);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+/* Reusable mobile horizontal scroll-snap carousel (< 768px only) */
+@media (max-width: 767px) {
+  .swipe {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 4px 16px 8px;
+    margin-left: -1rem;
+    margin-right: -1rem;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .swipe::-webkit-scrollbar {
+    display: none;
+  }
+
+  .swipe > * {
+    flex: 0 0 85%;
+    scroll-snap-align: center;
+  }
+}
+
+.swipe-chips {
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.swipe-chips::-webkit-scrollbar {
+  display: none;
+}
+
+.inline-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 0;
+}
+
 .font-serif-display {
   font-family: var(--font-serif), Georgia, Cambria, "Times New Roman", serif;
 }
@@ -84,8 +148,10 @@ details.r2r-faq[open] .r2r-faq-chevron {
   }
 }
 
-.r2r-nudge-arrow {
-  animation: r2r-nudge-down 2.2s ease-in-out infinite;
+@media (prefers-reduced-motion: no-preference) {
+  .r2r-nudge-arrow {
+    animation: r2r-nudge-down 2.2s ease-in-out infinite;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

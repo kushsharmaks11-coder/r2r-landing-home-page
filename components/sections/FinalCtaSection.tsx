@@ -35,7 +35,7 @@ export function FinalCtaSection() {
     <section
       id="final-cta"
       aria-labelledby="final-cta-heading"
-      className="relative overflow-hidden bg-[var(--ink-navy)] py-16 text-white md:py-20"
+      className="relative overflow-hidden bg-[var(--ink-navy)] py-10 text-white md:py-20"
     >
       <div aria-hidden="true" className="r2r-navy-glow pointer-events-none absolute inset-0" />
       <Container className="relative z-10">
@@ -53,15 +53,15 @@ export function FinalCtaSection() {
             {support}
           </p>
 
-          {/* 1-Tap High-Intent Stage Selector for Pre-Filled WhatsApp Message */}
+          {/* 1-Tap High-Intent Stage Selector (>= 44px hit area & >= 8px spacing) */}
           <div className="mt-6">
-            <p className="text-xs font-medium uppercase tracking-[0.1em] text-slate-300">
+            <p className="text-[13px] font-medium uppercase tracking-[0.08em] text-slate-300">
               Tap your stage to pre-fill your WhatsApp message (optional)
             </p>
             <div
               role="group"
               aria-label="Select your current SSB stage"
-              className="mt-2.5 flex flex-wrap items-center justify-center gap-2"
+              className="mt-2.5 flex flex-wrap items-center justify-center gap-2.5"
             >
               {STAGE_INTENTS.map((stage) => {
                 const isSelected = selectedStageId === stage.id;
@@ -73,7 +73,7 @@ export function FinalCtaSection() {
                     onClick={() =>
                       setSelectedStageId((prev) => (prev === stage.id ? null : stage.id))
                     }
-                    className={`min-h-[40px] rounded-full border px-4 py-1.5 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-gold-light)] sm:text-sm ${
+                    className={`min-h-[44px] rounded-full border px-4 py-2 text-[13px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-gold-light)] sm:text-sm ${
                       isSelected
                         ? "border-[var(--accent-gold-light)] bg-[var(--accent-gold-light)]/15 text-[var(--accent-gold-light)]"
                         : "border-[var(--border-dark)] bg-white/5 text-slate-200 hover:border-slate-400 hover:bg-white/10"
@@ -85,7 +85,7 @@ export function FinalCtaSection() {
               })}
             </div>
             {selectedStage ? (
-              <p className="mt-2 text-xs text-[var(--accent-gold-light)]">
+              <p className="mt-2 text-[13px] text-[var(--accent-gold-light)]">
                 WhatsApp note pre-filled for {selectedStage.label}
               </p>
             ) : null}
@@ -110,7 +110,7 @@ export function FinalCtaSection() {
           </div>
 
           <div className="mt-7 flex flex-col items-center justify-center gap-x-6 gap-y-2 border-t border-[var(--border-dark)] pt-5 text-sm text-slate-300 sm:flex-row">
-            <p>
+            <p className="py-1.5">
               WhatsApp:{" "}
               <strong className="select-all text-white">
                 {siteConfig.contact.whatsappNumberDisplay}
@@ -120,7 +120,7 @@ export function FinalCtaSection() {
               Prefer a call?{" "}
               <a
                 href={siteConfig.contact.callPhoneHref}
-                className="inline-flex min-h-[44px] items-center gap-1.5 font-semibold text-white underline underline-offset-4 hover:text-[var(--accent-gold-light)]"
+                className="inline-flex min-h-[44px] items-center gap-1.5 py-2 font-semibold text-white underline underline-offset-4 hover:text-[var(--accent-gold-light)]"
               >
                 <PhoneCall className="h-4 w-4" aria-hidden="true" />
                 <span>{siteConfig.contact.callPhone}</span>

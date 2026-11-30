@@ -16,7 +16,7 @@ export function ProofStrip() {
           {siteConfig.proofStrip.map((item, idx) => (
             <div
               key={item.id}
-              className={`px-3 py-5 sm:px-6 sm:py-6 ${idx % 2 === 1 ? "border-l border-[var(--border-dark)] md:border-l-0" : ""}`}
+              className={`px-3 py-4 sm:px-6 sm:py-6 ${idx % 2 === 1 ? "border-l border-[var(--border-dark)] md:border-l-0" : ""}`}
             >
               <p className="font-serif-display text-3xl font-bold tracking-tight text-[var(--accent-gold-light)] sm:text-[2.25rem]">
                 <CountUpValue
@@ -35,13 +35,13 @@ export function ProofStrip() {
                   href={item.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-0.5 inline-flex items-center gap-1 text-xs text-slate-300 underline decoration-slate-500 underline-offset-4 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                  className="inline-flex min-h-[44px] items-center gap-1 py-2 text-[13px] text-slate-300 underline decoration-slate-500 underline-offset-4 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:text-sm"
                 >
                   <span>{item.sublabel}</span>
-                  <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                  <ArrowUpRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                 </a>
               ) : (
-                <p className="mt-0.5 text-xs text-slate-300">{item.sublabel}</p>
+                <p className="mt-1 text-[13px] text-slate-300 sm:text-sm">{item.sublabel}</p>
               )}
             </div>
           ))}

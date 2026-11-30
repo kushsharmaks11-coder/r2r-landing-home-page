@@ -7,40 +7,47 @@ import { buildWhatsAppUrl } from "@/lib/whatsapp";
 import { trackEvent } from "@/lib/analytics";
 
 export function PersistentMobileBar() {
-  const [heroVisible, setHeroVisible] = useState(true);
-  const [finalVisible, setFinalVisible] = useState(false);
+  const [shouldShow, setShouldShow] = useState(false);
 
   useEffect(() => {
     const heroEl = document.getElementById("hero");
     const finalEl = document.getElementById("final-cta");
-    if (!heroEl && !finalEl) return;
+    const footerEl = document.getElementById("site-footer");
+    if (!heroEl && !finalEl && !footerEl) return;
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (entry.target.id === "hero") {
-            setHeroVisible(entry.isIntersecting);
-          }
-          if (entry.target.id === "final-cta") {
-            setFinalVisible(entry.isIntersecting);
-          }
-        }
-      },
-      { threshold: 0.1 }
-    );
+    const inViewport = (el: HTMLElement | null) => {
+      if (!el) return false;
+      const r = el.getBoundingClientRect();
+      return r.top < window.innerHeight - 10 && r.bottom > 10;
+    };
 
+    const syncVisibility = () => {
+      const hidden = inViewport(heroEl) || inViewport(finalEl) || inViewport(footerEl);
+      setShouldShow(!hidden);
+    };
+
+    syncVisibility();
+
+    const observer = new IntersectionObserver(syncVisibility, { threshold: [0, 0.05] });
     if (heroEl) observer.observe(heroEl);
     if (finalEl) observer.observe(finalEl);
+    if (footerEl) observer.observe(footerEl);
 
-    return () => observer.disconnect();
+    window.addEventListener("scroll", syncVisibility, { passive: true });
+    window.addEventListener("resize", syncVisibility, { passive: true });
+
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("scroll", syncVisibility);
+      window.removeEventListener("resize", syncVisibility);
+    };
   }, []);
-
-  const shouldShow = !heroVisible && !finalVisible;
 
   return (
     <div
       aria-label="Quick contact bar"
-      className={`fixed inset-x-0 bottom-0 z-40 border-t border-[var(--border-light)] bg-[var(--bg-paper)]/95 px-3 py-2.5 backdrop-blur-md transition-transform duration-200 md:hidden ${
+      aria-hidden={!shouldShow}
+      className={`fixed inset-x-0 bottom-0 z-40 border-t border-[var(--border-light)] bg-[var(--bg-paper)]/95 px-3 py-2.5 backdrop-blur-md transition-transform duration-200 motion-reduce:transition-none md:hidden ${
         shouldShow ? "translate-y-0" : "pointer-events-none translate-y-full"
       }`}
       style={{ paddingBottom: "calc(0.625rem + env(safe-area-inset-bottom))" }}
@@ -52,17 +59,17 @@ export function PersistentMobileBar() {
           rel="noopener noreferrer"
           tabIndex={shouldShow ? 0 : -1}
           onClick={() => trackEvent("whatsapp_click", { location: "mobile_bar" })}
-          className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[var(--accent-laurel)] px-3 py-2.5 text-sm font-semibold text-white shadow-sm"
+          className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[var(--accent-laurel)] px-3 py-2 text-sm font-semibold text-white shadow-sm"
         >
           <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
-          <span>WhatsApp</span>
+          <span>Chat on WhatsApp</span>
         </a>
 
         <a
           href={siteConfig.contact.callPhoneHref}
           tabIndex={shouldShow ? 0 : -1}
           onClick={() => trackEvent("call_click", { location: "mobile_bar" })}
-          className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border-[1.5px] border-[var(--ink-navy)] bg-white px-3 py-2.5 text-sm font-semibold text-[var(--ink-navy)]"
+          className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border-[1.5px] border-[var(--ink-navy)] bg-white px-3 py-2 text-sm font-semibold text-[var(--ink-navy)]"
         >
           <PhoneCall className="h-4 w-4 shrink-0" aria-hidden="true" />
           <span>Call</span>
