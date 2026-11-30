@@ -66,7 +66,7 @@ export const siteConfig = {
     eyebrow: "Where Every Student Matters",
     headline: "Your SSB journey is personal. Your preparation should be too.",
     subheadline:
-      "Small offline batches, one-on-one mentor interaction, and honest feedback on your own responses—so you understand your strengths and work on what's actually holding you back.",
+      "Small offline batches, 1:1 mentor time and honest feedback on your own responses — so you know exactly what's holding you back.",
     primaryCtaLabel: "Connect with us",
     secondaryCtaLabel: "Explore Programmes",
     /** [TO CONFIRM] Confirm with R2R that the first WhatsApp chat/call is free */
@@ -152,20 +152,18 @@ export const siteConfig = {
       src: "/images/students-writing-class.webp",
       alt: "Five SSB aspirants seated in blue classroom desk-chairs writing practice responses in their notebooks at R2R",
     },
-    stakesLine:
-      "Without specific feedback on your own responses, the next attempt can look a lot like the last one.",
-    bridgeCtaLabel: "See why R2R is different",
+    bridgeCtaLabel: "Here's how we fix that",
   },
 
   differentiatorsSection: {
     eyebrow: "The R2R Difference",
     headline: "No two aspirants are the same. Neither is our mentoring.",
-    subheadline: "Three commitments that keep every session focused on you, not a batch script.",
-    onlineFootnote: "Online batches also keep limited seats so every student gets live speaking time.",
+    subheadline: "Three commitments. Every session focused on you.",
+    onlineFootnote: "Online batches: limited seats, so everyone gets live speaking time.",
     items: [
       {
         number: "01",
-        painFix: "Crowded hall → Max 15 offline",
+        painFix: "Crowded hall → Small Delhi batch",
         title: "Small batches built so you actually speak",
         chips: [
           { icon: "mic", label: "Speak daily" },
@@ -477,7 +475,7 @@ export const siteConfig = {
   storiesSection: {
     eyebrow: "Signature Stories",
     headline: "Real aspirants. Real journeys.",
-    subheadline: "Quick snapshots from students who broke through—tap any card to read their full story on our blog.",
+    subheadline: "Tap any story to read the full journey.",
     blogUrl: "https://r2rssb.com/blog/",
     /** TODO: OWNER CONTENT — student photos (with consent); set photo: null when unavailable */
     featured: [
@@ -487,8 +485,7 @@ export const siteConfig = {
         photoAlt: null as string | null,
         outcomeTag: "Recommended · 7th attempt",
         historyTag: "4 screen-outs & 3 conference-outs",
-        before: "Overthinking TAT & Self Description after repeated setbacks.",
-        shift: "Worked on her own responses and trusted sound judgement over scripts.",
+        outcomeLine: "Stopped relying on scripts and worked on her own responses.",
         takeaway: "Feedback should build your judgement, not script dependence.",
         blogUrl:
           "https://r2rssb.com/from-4-screen-outs-to-recommendation-nitus-journey-to-success-in-her-7th-ssb-attempt/",
@@ -498,9 +495,8 @@ export const siteConfig = {
         photo: null as string | null,
         photoAlt: null as string | null,
         outcomeTag: "Recommended · 5th attempt",
-        historyTag: "AFCAT 2 2025 · Psychology Batch + 1:1",
-        before: "Understood Psych theory, couldn't spot gaps in his own TAT & PI.",
-        shift: "1:1 reviews on story actions, emotions, realism, and conclusions.",
+        historyTag: "AFCAT 2 2025 · Psychology batch + 1:1",
+        outcomeLine: "1:1 reviews showed the gaps in his own TAT and PI.",
         takeaway: "Knowing theory isn't the same as applying it to your own answers.",
         blogUrl:
           "https://r2rssb.com/how-personalized-mentorship-helped-abhishek-earn-his-ssb-recommendation/",
@@ -511,8 +507,7 @@ export const siteConfig = {
         photoAlt: null as string | null,
         outcomeTag: "Recommended · 7th attempt",
         historyTag: "5 consecutive screen-outs · Gap year",
-        before: "Worried how his literature degree and academic gap would land in PI.",
-        shift: "Examined his real decisions with Rahul Sir instead of hiding his story.",
+        outcomeLine: "Learned to explain his degree and gap year honestly in the PI.",
         takeaway: "Don't hide your story—understand it and explain it honestly.",
         blogUrl:
           "https://r2rssb.com/ankit-dhakas-ssb-journey-from-a-gap-year-in-bachelors-five-consecutive-screen-outs-to-recommendation-in-his-7th-attempt/",
@@ -547,7 +542,7 @@ export const siteConfig = {
     disclaimer:
       "Recommendation decisions are made by the SSB board. Medical fitness and joining are separate processes.",
     ctaPrompt: "Want to understand what you need to work on?",
-    ctaLabel: "Get your responses reviewed",
+    ctaLabel: "Connect with us",
   },
 
   mentorsSection: {
@@ -569,8 +564,7 @@ export const siteConfig = {
         photoAlt: "Shashank Rai, Founder of Road to Recommendation",
         role: "Founder",
         credentials: "AIR 19 (CDS-1 2018) · Recommended Twice (Indian Army) · Teaching since 2019",
-        approach:
-          "Built R2R around closing individual response gaps rather than rehearsed templates.",
+        approach: "Closes individual response gaps beyond generic scripts.",
         isFounder: true,
       },
       {
@@ -580,8 +574,7 @@ export const siteConfig = {
         photoAlt: "Neha Vasishth, Psychology and Screening Mentor at R2R",
         role: "Psychology & Screening Mentor",
         credentials: "Recommended Thrice · Master in Health Administration (TISS)",
-        approach:
-          "Focuses on bringing clarity and structure to your own real-life experiences.",
+        approach: "Brings structure to your own real-life experiences.",
         isFounder: false,
       },
       {
@@ -591,8 +584,7 @@ export const siteConfig = {
         photoAlt: "Rahul Sharma, Interview Mentor at R2R",
         role: "Interview Mentor",
         credentials: "JAG-35 AIR 9 · Lawyer by profession",
-        approach:
-          "Guides deep self-introspection so you articulate your decisions and OLQs clearly.",
+        approach: "Guides self-introspection for clear, honest interviews.",
         isFounder: false,
       },
     ],
@@ -754,7 +746,7 @@ export const siteConfig = {
     eyebrow: "Take the first step",
     headline: "Your journey deserves personal guidance.",
     support:
-      "Say hi on WhatsApp. We'll understand where you are, answer your questions, and set up a call with a mentor.",
+      "Say hi on WhatsApp. We'll understand where you are and set up a call with a mentor.",
     primaryCtaLabel: "Connect with us",
     secondaryCtaLabel: "Explore Programmes",
   },
@@ -762,7 +754,7 @@ export const siteConfig = {
   navigation: {
     links: [
       { label: "Programmes", href: "#programmes", external: false },
-      { label: "Our Approach", href: "#approach", external: false },
+      { label: "Our Approach", href: "#difference", external: false },
       { label: "Success Stories", href: "#stories", external: false },
       { label: "Mentors", href: "#mentors", external: false },
       { label: "FAQ", href: "#faq", external: false },
@@ -774,7 +766,7 @@ export const siteConfig = {
   footer: {
     quickLinks: [
       { label: "Programmes", href: "#programmes", external: false },
-      { label: "Our Approach", href: "#approach", external: false },
+      { label: "Our Approach", href: "#difference", external: false },
       { label: "Success Stories", href: "#stories", external: false },
       { label: "Mentors", href: "#mentors", external: false },
       { label: "FAQ", href: "#faq", external: false },

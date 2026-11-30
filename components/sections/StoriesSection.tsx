@@ -28,7 +28,6 @@ export function StoriesSection() {
       className="border-y border-[var(--border-light)] bg-[var(--bg-sand)] py-7 md:py-20"
     >
       <Container>
-        {/* Header with Hero-Style Laurel Italic Keywords & Direct Blog Link */}
         <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-laurel)]">
@@ -42,7 +41,7 @@ export function StoriesSection() {
               Real <em className="italic text-[var(--accent-laurel)]">aspirants</em>. Real{" "}
               <em className="italic text-[var(--accent-laurel)]">journeys</em>.
             </h2>
-            <p className="mt-2.5 text-base leading-[1.6] text-[var(--ink-body)]">
+            <p className="mt-2 text-base leading-[1.6] text-[var(--ink-body)]">
               {subheadline}
             </p>
           </div>
@@ -108,23 +107,17 @@ export function StoriesSection() {
                   </div>
                 </div>
 
-                <div className="mt-4 space-y-2 text-sm leading-relaxed">
-                  <p className="text-[var(--ink-body)]">
-                    <span className="font-semibold text-[var(--ink-navy)]">Before: </span>
-                    {story.before}
-                  </p>
-                  <p className="text-[var(--ink-body)]">
-                    <span className="font-semibold text-[var(--accent-laurel)]">Shift: </span>
-                    {story.shift}
-                  </p>
-                </div>
+                {/* Single Outcome Line */}
+                <p className="mt-3.5 text-sm leading-relaxed text-[var(--ink-body)]">
+                  {story.outcomeLine}
+                </p>
 
-                <blockquote className="mt-4 border-l-2 border-[var(--accent-laurel)] bg-[var(--bg-paper)] px-3.5 py-2.5 text-sm font-medium italic leading-relaxed text-[var(--ink-navy)]">
+                <blockquote className="mt-3.5 border-l-2 border-[var(--accent-laurel)] bg-[var(--bg-paper)] px-3.5 py-2.5 text-sm font-medium italic leading-relaxed text-[var(--ink-navy)]">
                   &ldquo;{story.takeaway}&rdquo;
                 </blockquote>
               </div>
 
-              <div className="mt-5 border-t border-[var(--border-light)] pt-3.5">
+              <div className="mt-4 border-t border-[var(--border-light)] pt-3">
                 <a
                   href={story.blogUrl}
                   target="_blank"
@@ -142,11 +135,11 @@ export function StoriesSection() {
           ))}
         </SwipeCarousel>
 
-        {/* Horizontal Scrollable Row of Chips on Mobile / 4 Columns on Desktop */}
+        {/* Horizontal Scrollable Chip Row on Mobile / 4 Columns on Desktop */}
         <div className="mt-4 rounded-2xl border border-[var(--border-light)] bg-white/90 p-3.5 sm:p-5">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--ink-navy)]">
-              Want to explore more journeys? Jump straight to a story:
+              More journeys
             </p>
             <a
               href={blogUrl}
@@ -162,7 +155,7 @@ export function StoriesSection() {
             </a>
           </div>
 
-          <div className="swipe-chips mt-2 flex gap-2.5 overflow-x-auto pb-1 md:grid md:grid-cols-4 md:overflow-visible md:pb-0">
+          <div className="swipe-chips mt-1.5 flex gap-2.5 overflow-x-auto pb-1 md:grid md:grid-cols-4 md:overflow-visible md:pb-0">
             {additionalStories.map((story) => (
               <a
                 key={story.name}
@@ -193,8 +186,8 @@ export function StoriesSection() {
           <p className="mt-3 text-[13px] text-[var(--ink-muted)] sm:text-sm">{disclaimer}</p>
         </div>
 
-        {/* Compact Primary CTA Strip */}
-        <div className="mt-5 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[var(--border-light)] bg-white px-5 py-4 sm:flex-row sm:items-center sm:px-6">
+        {/* Mid-Page CTA Strip */}
+        <div className="mt-4 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[var(--border-light)] bg-white px-5 py-4 sm:flex-row sm:items-center sm:px-6">
           <p className="font-serif-display text-lg font-semibold text-[var(--ink-navy)] sm:text-xl">
             {ctaPrompt}
           </p>

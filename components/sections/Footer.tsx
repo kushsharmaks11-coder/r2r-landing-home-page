@@ -33,10 +33,8 @@ export function Footer() {
               </div>
             </div>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-300">
-              Personalised SSB interview, Psychology (TAT, WAT, SRT, Self Description), GTO &amp;
-              Screening preparation in <strong className="font-semibold text-white">Patel Nagar, New Delhi</strong>{" "}
-              (offline batches capped at 15 students) and live online across India for NDA, CDS,
-              AFCAT, JAG &amp; Coast Guard aspirants.
+              Personalised SSB interview, Psychology, GTO &amp; Screening mentoring in Patel Nagar,
+              New Delhi and live online across India.
             </p>
             <div className="mt-5 flex flex-wrap gap-2.5 text-[13px] font-semibold">
               <a
@@ -199,7 +197,7 @@ export function Footer() {
                     Patel Nagar, New Delhi (Metro Gate No. 4)
                   </p>
                   <p className="mt-0.5 text-[13px] text-slate-400">
-                    Offline classroom (max 15 students) · 9:00 AM – 5:00 PM
+                    Offline classroom · 9:00 AM – 5:00 PM
                   </p>
                   <a
                     href={siteConfig.contact.googleMapsUrl}
@@ -234,14 +232,11 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Compact AI/Local SEO Summary at the bottom (>= 13px) */}
+        {/* Compact AI/Local SEO Summary at the bottom (13px) */}
         <div className="mt-4 rounded-xl border border-[var(--border-dark)] bg-white/[0.03] px-4 py-3 text-[13px] leading-relaxed text-slate-300">
-          <span className="font-semibold text-white">R2R SSB Preparation — New Delhi &amp; Online: </span>
-          Small-batch offline SSB mentoring in Patel Nagar, New Delhi (15-day batch, ₹18,000, max 15
-          students) &amp; Live Online Complete SSB Batch (₹12,037 incl. GST). Guided by Shashank Rai
-          (AIR 19, recommended twice), Neha Vasishth (recommended thrice) &amp; Rahul Sharma (JAG AIR
-          9). 530+ recommended students · 5.0 ★ Google rating (148 reviews). Recommendation decisions
-          rest solely with the SSB board.
+          R2R — personalised SSB coaching in Patel Nagar, New Delhi (offline batches of max 15) and
+          live online across India for NDA, CDS, AFCAT, JAG &amp; Coast Guard aspirants.
+          Recommendation decisions rest solely with the SSB board.
         </div>
       </Container>
     </footer>

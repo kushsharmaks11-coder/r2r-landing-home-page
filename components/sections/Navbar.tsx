@@ -8,7 +8,7 @@ import { buildWhatsAppUrl } from "@/lib/whatsapp";
 import { trackEvent } from "@/lib/analytics";
 import { Container } from "@/components/shared/Container";
 
-const SECTION_IDS = ["programmes", "approach", "stories", "mentors", "faq"] as const;
+const SECTION_IDS = ["difference", "programmes", "stories", "mentors", "faq"] as const;
 
 export function Navbar() {
   const [activeId, setActiveId] = useState<string>("");

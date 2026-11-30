@@ -5,7 +5,6 @@ import { ProofStrip } from "@/components/sections/ProofStrip";
 import { ProblemSection } from "@/components/sections/ProblemSection";
 import { WorkshopBannerSection } from "@/components/sections/WorkshopBannerSection";
 import { DifferenceSection } from "@/components/sections/DifferenceSection";
-import { ApproachSection } from "@/components/sections/ApproachSection";
 import { ProgrammesSection } from "@/components/sections/ProgrammesSection";
 import { StoriesSection } from "@/components/sections/StoriesSection";
 import { MentorsSection } from "@/components/sections/MentorsSection";
@@ -144,7 +143,6 @@ export default function HomePage() {
         <ProblemSection />
         <WorkshopBannerSection />
         <DifferenceSection />
-        <ApproachSection />
         <ProgrammesSection />
         <StoriesSection />
         <MentorsSection />

@@ -35,12 +35,11 @@ export function FaqSection() {
               >
                 {headline}
               </h2>
-              <p className="mt-3 text-base leading-[1.6] text-[var(--ink-body)]">
-                Everything from batch limits and fees to whether we guarantee recommendation—answered
-                straight.
+              <p className="mt-2.5 text-base leading-[1.6] text-[var(--ink-body)]">
+                Fees, batch size, guarantees — answered straight.
               </p>
               <div className="mt-5">
-                <WhatsAppCTA location="faq" fullWidthOnMobile />
+                <WhatsAppCTA location="faq" label="Ask on WhatsApp" fullWidthOnMobile />
               </div>
             </div>
           </div>

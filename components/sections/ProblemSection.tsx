@@ -22,8 +22,7 @@ const STAGE_META = {
 } as const;
 
 export function ProblemSection() {
-  const { eyebrow, headline, voices, image, stakesLine, bridgeCtaLabel } =
-    siteConfig.problemSection;
+  const { eyebrow, headline, voices, image, bridgeCtaLabel } = siteConfig.problemSection;
 
   const listRef = useRef<HTMLUListElement>(null);
   const [inView, setInView] = useState(false);
@@ -143,20 +142,17 @@ export function ProblemSection() {
                 />
               </div>
               <p className="border-t border-[var(--border-light)] bg-white px-4 py-3 font-serif-display text-sm italic font-medium leading-snug text-[var(--accent-laurel)]">
-                Written TAT, WAT &amp; SRT practice — where individual patterns actually show up.
+                Written TAT, WAT &amp; SRT practice — where your patterns show up.
               </p>
             </div>
           </div>
         </div>
 
-        {/* Full-Width Stakes Strip with Nudging Bridge Arrow */}
-        <div className="mt-5 flex flex-col items-start justify-between gap-3 rounded-2xl border border-[var(--accent-laurel)]/25 bg-[var(--accent-laurel-soft)]/70 px-5 py-4 sm:mt-10 sm:flex-row sm:items-center sm:px-8 sm:py-5">
-          <p className="max-w-[62ch] font-serif-display text-lg font-medium leading-snug text-[var(--ink-navy)] sm:text-xl">
-            {stakesLine}
-          </p>
+        {/* Single Centered Bridge Link */}
+        <div className="mt-6 text-center sm:mt-8">
           <a
             href="#difference"
-            className="inline-flex min-h-[44px] shrink-0 items-center gap-1.5 py-2 text-sm font-semibold text-[var(--accent-laurel)] underline underline-offset-4 hover:text-[var(--accent-laurel-hover)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-laurel)]"
+            className="inline-flex min-h-[44px] items-center justify-center gap-1.5 px-3 py-2 text-base font-semibold text-[var(--accent-laurel)] underline underline-offset-4 hover:text-[var(--accent-laurel-hover)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-laurel)]"
           >
             <span>{bridgeCtaLabel}</span>
             <ArrowDown className="r2r-nudge-arrow h-4 w-4" aria-hidden="true" />
