@@ -30,8 +30,7 @@ const CHIP_ICONS = {
 } as const;
 
 export function DifferenceSection() {
-  const { eyebrow, headline, subheadline, onlineFootnote, items } =
-    siteConfig.differentiatorsSection;
+  const { eyebrow, headline, subheadline, items } = siteConfig.differentiatorsSection;
 
   const sectionRef = useRef<HTMLDivElement>(null);
   const [inView, setInView] = useState(false);
@@ -194,8 +193,6 @@ export function DifferenceSection() {
             </article>
           ))}
         </SwipeCarousel>
-
-        <p className="mt-4 text-sm font-medium text-[var(--ink-muted)]">{onlineFootnote}</p>
       </Container>
     </section>
   );

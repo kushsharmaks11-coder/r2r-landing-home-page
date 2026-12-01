@@ -143,12 +143,6 @@ export function MentorsSection() {
                     {mentor.credentials}
                   </p>
                 </div>
-
-                {mentor.approach ? (
-                  <p className="mt-2.5 text-sm leading-relaxed text-[var(--ink-body)]">
-                    {mentor.approach}
-                  </p>
-                ) : null}
               </div>
             </article>
           ))}

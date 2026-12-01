@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowDown, ArrowUpRight, Star } from "lucide-react";
+import { ArrowDown } from "lucide-react";
 import { isBatchDateUpcoming, siteConfig } from "@/content/site";
 import { Container } from "@/components/shared/Container";
 import { WhatsAppCTA } from "@/components/shared/WhatsAppCTA";
@@ -70,26 +70,6 @@ export function Hero() {
                 <ArrowDown className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" aria-hidden="true" />
               </a>
             </div>
-
-            {/* Single Proof Line Above the Fold (>=13px, 44px link target) */}
-            <p className="mt-1 flex flex-wrap items-center gap-x-1.5 text-[13px] font-medium text-[var(--ink-body)] sm:mt-3 sm:text-sm">
-              <span className="inline-flex items-center gap-1 font-semibold text-[var(--ink-navy)]">
-                <Star className="h-3.5 w-3.5 fill-[var(--accent-gold)] text-[var(--accent-gold)]" aria-hidden="true" />
-                <span>5.0</span>
-              </span>
-              <span aria-hidden="true">·</span>
-              <a
-                href={siteConfig.reviewsSection.googleProfileUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-[44px] items-center gap-0.5 font-semibold text-[var(--accent-laurel)] underline underline-offset-4 hover:text-[var(--accent-laurel-hover)]"
-              >
-                <span>148 Google reviews</span>
-                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </a>
-              <span aria-hidden="true">·</span>
-              <span>530+ recommended</span>
-            </p>
           </div>
 
           {/* Layered Classroom Photography + Overlapping Frosted Batch Proof Card */}

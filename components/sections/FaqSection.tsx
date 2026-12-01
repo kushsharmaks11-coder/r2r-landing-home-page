@@ -6,7 +6,7 @@ import { siteConfig } from "@/content/site";
 import { trackEvent } from "@/lib/analytics";
 import { Container } from "@/components/shared/Container";
 
-const INITIAL_FAQ_COUNT = 5;
+const INITIAL_FAQ_COUNT = 4;
 
 export function FaqSection() {
   const { eyebrow, headline, items } = siteConfig.faqSection;

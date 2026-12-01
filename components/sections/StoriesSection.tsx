@@ -6,20 +6,9 @@ import { siteConfig } from "@/content/site";
 import { trackEvent } from "@/lib/analytics";
 import { Container } from "@/components/shared/Container";
 import { SwipeCarousel } from "@/components/shared/SwipeCarousel";
-import { WhatsAppCTA } from "@/components/shared/WhatsAppCTA";
 
 export function StoriesSection() {
-  const {
-    eyebrow,
-    headline,
-    subheadline,
-    blogUrl,
-    featured,
-    additionalStories,
-    disclaimer,
-    ctaPrompt,
-    ctaLabel,
-  } = siteConfig.storiesSection;
+  const { eyebrow, headline, subheadline, blogUrl, featured } = siteConfig.storiesSection;
 
   return (
     <section
@@ -107,11 +96,6 @@ export function StoriesSection() {
                   </div>
                 </div>
 
-                {/* Single Outcome Line */}
-                <p className="mt-3.5 text-sm leading-relaxed text-[var(--ink-body)]">
-                  {story.outcomeLine}
-                </p>
-
                 <blockquote className="mt-3.5 border-l-2 border-[var(--accent-laurel)] bg-[var(--bg-paper)] px-3.5 py-2.5 text-sm font-medium italic leading-relaxed text-[var(--ink-navy)]">
                   &ldquo;{story.takeaway}&rdquo;
                 </blockquote>
@@ -135,63 +119,21 @@ export function StoriesSection() {
           ))}
         </SwipeCarousel>
 
-        {/* Horizontal Scrollable Chip Row on Mobile / 4 Columns on Desktop */}
-        <div className="mt-4 rounded-2xl border border-[var(--border-light)] bg-white/90 p-3.5 sm:p-5">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--ink-navy)]">
-              More journeys
-            </p>
-            <a
-              href={blogUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() =>
-                trackEvent("story_read_click", { location: "stories", student: "more_blog" })
-              }
-              className="inline-flex min-h-[44px] items-center gap-1 py-2 text-sm font-semibold text-[var(--accent-laurel)] underline underline-offset-4 hover:text-[var(--accent-laurel-hover)]"
-            >
-              <span>Open R2R Blog</span>
-              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-            </a>
-          </div>
-
-          <div className="swipe-chips mt-1.5 flex gap-2.5 overflow-x-auto pb-1 md:grid md:grid-cols-4 md:overflow-visible md:pb-0">
-            {additionalStories.map((story) => (
-              <a
-                key={story.name}
-                href={story.blogUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() =>
-                  trackEvent("story_read_click", { location: "stories", student: story.name })
-                }
-                className="group flex min-h-[44px] shrink-0 items-center justify-between gap-3 rounded-xl border border-[var(--border-light)] bg-[var(--bg-paper)] px-3.5 py-2 transition-colors hover:border-[var(--accent-laurel)] hover:bg-[var(--accent-laurel-soft)]/50 md:shrink"
-              >
-                <div className="min-w-0">
-                  <span className="block truncate font-serif-display text-[15px] font-semibold text-[var(--ink-navy)] group-hover:text-[var(--accent-laurel)]">
-                    {story.name}
-                  </span>
-                  <span className="block truncate text-[13px] text-[var(--ink-muted)]">
-                    {story.meta}
-                  </span>
-                </div>
-                <ArrowUpRight
-                  className="h-4 w-4 shrink-0 text-[var(--ink-muted)] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[var(--accent-laurel)]"
-                  aria-hidden="true"
-                />
-              </a>
-            ))}
-          </div>
-
-          <p className="mt-3 text-[13px] text-[var(--ink-muted)] sm:text-sm">{disclaimer}</p>
-        </div>
-
-        {/* Mid-Page CTA Strip */}
-        <div className="mt-4 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[var(--border-light)] bg-white px-5 py-4 sm:flex-row sm:items-center sm:px-6">
-          <p className="font-serif-display text-lg font-semibold text-[var(--ink-navy)] sm:text-xl">
-            {ctaPrompt}
-          </p>
-          <WhatsAppCTA location="stories" label={ctaLabel} fullWidthOnMobile />
+        {/* Mobile "Explore more" link connected to R2R Blog */}
+        <div className="mt-5 flex justify-center md:hidden">
+          <a
+            href={blogUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() =>
+              trackEvent("story_read_click", { location: "stories", student: "more_blog" })
+            }
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-[var(--border-light)] bg-white px-5 py-2.5 text-sm font-semibold text-[var(--ink-navy)] shadow-xs transition-colors hover:border-[var(--accent-laurel)] hover:text-[var(--accent-laurel)]"
+          >
+            <BookOpen className="h-4 w-4 text-[var(--accent-laurel)]" aria-hidden="true" />
+            <span>Explore more journeys</span>
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </a>
         </div>
       </Container>
     </section>

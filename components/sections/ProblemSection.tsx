@@ -64,10 +64,6 @@ export function ProblemSection() {
           >
             {headline}
           </h2>
-          <p className="mt-3 text-base leading-[1.6] text-[var(--ink-body)] sm:text-[1.0625rem]">
-            Most aspirants aren&apos;t short on effort. They&apos;re short on{" "}
-            <strong className="font-semibold text-[var(--ink-navy)]">specific feedback</strong>.
-          </p>
         </div>
 
         {/* Aligned 2-Column Split: 3 Staggered Cards Left / Flush Photo Right */}
