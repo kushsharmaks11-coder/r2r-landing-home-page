@@ -20,25 +20,6 @@ export function ProgrammesSection() {
       className="r2r-paper-mesh relative overflow-hidden bg-[var(--bg-paper)] py-9 md:py-20"
     >
       <Container className="relative z-10">
-        {/* Slim Step 0 Strip (replaces removed Our Approach section) */}
-        <div className="mb-7 flex flex-col items-start justify-between gap-3 rounded-2xl border border-[var(--border-dark)] bg-[var(--ink-navy)] px-4 py-3.5 text-white sm:flex-row sm:items-center sm:px-6">
-          <p className="text-sm leading-relaxed text-slate-200">
-            <strong className="font-semibold text-[var(--accent-gold-light)]">Step 0: </strong>
-            Say &ldquo;Hi&rdquo; on WhatsApp with your entry, past attempts and what feels unclear —
-            a mentor will set up a call.
-          </p>
-          <a
-            href={buildWhatsAppUrl()}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => trackEvent("whatsapp_click", { location: "plan" })}
-            className="inline-flex min-h-[44px] w-full shrink-0 items-center justify-center gap-2 rounded-lg bg-[var(--accent-laurel)] px-4 py-2 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[var(--accent-laurel-hover)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:w-auto"
-          >
-            <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
-            <span>WhatsApp</span>
-          </a>
-        </div>
-
         <div className="max-w-2xl">
           <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-laurel)]">
             {eyebrow}
@@ -294,7 +275,7 @@ export function ProgrammesSection() {
             </p>
           </div>
 
-          <div className="flex shrink-0 flex-col gap-2.5 sm:flex-row sm:items-center">
+          <div className="flex shrink-0 items-center">
             <a
               href="https://r2rssb.graphy.com/s/store"
               target="_blank"
@@ -305,25 +286,10 @@ export function ProgrammesSection() {
                   programme: "graphy_all_courses",
                 })
               }
-              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg border-[1.5px] border-[var(--ink-navy)] bg-white px-5 py-2.5 text-sm font-semibold text-[var(--ink-navy)] transition-colors hover:bg-[var(--bg-paper)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ink-navy)] sm:text-base"
+              className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-lg border-[1.5px] border-[var(--ink-navy)] bg-white px-5 py-2.5 text-sm font-semibold text-[var(--ink-navy)] transition-colors hover:bg-[var(--bg-paper)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ink-navy)] sm:w-auto sm:text-base"
             >
               <span>Browse All Courses</span>
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-            </a>
-
-            <a
-              href={buildWhatsAppUrl("Hi, I'm looking for help choosing a specific SSB module or batch.")}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() =>
-                trackEvent("whatsapp_click", {
-                  location: "programmes",
-                  programme: "module_guidance",
-                })
-              }
-              className="inline-flex min-h-[44px] items-center justify-center gap-1.5 px-2 py-2.5 text-sm font-semibold text-[var(--accent-laurel)] underline underline-offset-4 hover:text-[var(--accent-laurel-hover)]"
-            >
-              <span>Not sure? Ask a mentor</span>
             </a>
           </div>
         </div>

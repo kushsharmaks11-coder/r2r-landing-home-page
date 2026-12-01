@@ -5,7 +5,6 @@ import { ChevronDown } from "lucide-react";
 import { siteConfig } from "@/content/site";
 import { trackEvent } from "@/lib/analytics";
 import { Container } from "@/components/shared/Container";
-import { WhatsAppCTA } from "@/components/shared/WhatsAppCTA";
 
 const INITIAL_FAQ_COUNT = 5;
 
@@ -38,9 +37,6 @@ export function FaqSection() {
               <p className="mt-2.5 text-base leading-[1.6] text-[var(--ink-body)]">
                 Fees, batch size, guarantees — answered straight.
               </p>
-              <div className="mt-5">
-                <WhatsAppCTA location="faq" label="Ask on WhatsApp" fullWidthOnMobile />
-              </div>
             </div>
           </div>
 
