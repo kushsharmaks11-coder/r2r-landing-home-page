@@ -8,6 +8,76 @@ import { trackEvent } from "@/lib/analytics";
 import { Container } from "@/components/shared/Container";
 import { Reveal } from "@/components/shared/MotionPrimitives";
 
+const SSB_STAGES = [
+  {
+    id: "screening",
+    label: "Screening",
+    tests: "OIR test + PPDT story and discussion.",
+    r2r: "Practise both, with feedback on your own PPDT story and discussion.",
+  },
+  {
+    id: "psychology",
+    label: "Psychology",
+    tests: "TAT, WAT, SRT and Self Description.",
+    r2r: "Your responses reviewed 1:1 to spot patterns you keep repeating.",
+  },
+  {
+    id: "gto",
+    label: "GTO",
+    tests: "Group discussions, planning and outdoor group tasks.",
+    r2r: "Practise in a small group where your mentor observes you individually.",
+  },
+  {
+    id: "interview",
+    label: "Interview",
+    tests: "Personal interview based on your PIQ.",
+    r2r: "Mock interviews with feedback on your own answers and background.",
+  },
+] as const;
+
+type StageId = (typeof SSB_STAGES)[number]["id"];
+
+function StageChips({ cardKey }: { cardKey: "offline" | "online" }) {
+  const [openStage, setOpenStage] = useState<StageId | null>(null);
+  const active = SSB_STAGES.find((s) => s.id === openStage) ?? null;
+
+  return (
+    <div>
+      <div className="flex flex-wrap gap-1.5">
+        {SSB_STAGES.map((stage) => {
+          const isOpen = openStage === stage.id;
+          return (
+            <button
+              key={stage.id}
+              type="button"
+              aria-expanded={isOpen}
+              aria-controls={`${cardKey}-stage-panel`}
+              onClick={() => setOpenStage((prev) => (prev === stage.id ? null : stage.id))}
+              className={`min-h-[44px] rounded-lg border px-3 py-1.5 text-[13px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-laurel)] ${
+                isOpen
+                  ? "border-[var(--accent-laurel)] bg-[var(--accent-laurel-soft)] text-[var(--accent-laurel)]"
+                  : "border-[var(--border-light)] bg-white text-[var(--ink-navy)] hover:border-[var(--accent-laurel)]/50 hover:bg-[var(--bg-paper)]"
+              }`}
+            >
+              {stage.label}
+            </button>
+          );
+        })}
+      </div>
+
+      {active ? (
+        <div
+          id={`${cardKey}-stage-panel`}
+          className="mt-2 rounded-xl border border-[var(--border-light)] bg-[var(--bg-paper)] px-3.5 py-2.5 text-[13px] leading-relaxed"
+        >
+          <p className="font-semibold text-[var(--ink-navy)]">{active.tests}</p>
+          <p className="mt-0.5 text-[var(--ink-body)]">{active.r2r}</p>
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
 export function ProgrammesSection() {
   const { eyebrow, headline, offlineComplete, liveOnlineComplete } = siteConfig.programmesSection;
   const [mobileBatch, setMobileBatch] = useState<"offline" | "online">("offline");
@@ -104,10 +174,7 @@ export function ProgrammesSection() {
                   15 days · 9 AM–5 PM · Max 15 students · Patel Nagar (Metro Gate 4)
                 </p>
 
-                <p className="text-sm text-[var(--ink-body)]">
-                  <strong className="font-semibold text-[var(--ink-navy)]">Covers </strong>
-                  Screening · Psychology · GTO · Interview
-                </p>
+                <StageChips cardKey="offline" />
 
                 {/* Collapsible Details (Accommodation fee terms preserved) */}
                 <details className="r2r-faq rounded-xl border border-[var(--border-light)] bg-[var(--bg-paper)]/70 px-3.5 py-0.5">
@@ -198,6 +265,8 @@ export function ProgrammesSection() {
                     ? `15 days · Live + recordings · Starts ${liveOnlineComplete.nextBatch.displayLabel} · 1:1 reviews`
                     : "15 days · Live + recordings · 1:1 reviews"}
                 </p>
+
+                <StageChips cardKey="online" />
 
                 {/* Collapsible Daily Schedule */}
                 <details className="r2r-faq rounded-xl border border-[var(--border-light)] bg-[var(--bg-paper)]/70 px-3.5 py-0.5">

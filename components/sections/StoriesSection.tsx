@@ -76,19 +76,29 @@ export function StoriesSection() {
                   </span>
                 </div>
 
-                {/* Optional consented student photo (hidden when null) */}
-                <div className="mt-3 flex items-center gap-3">
+                {/* Consented student photo (72px mobile / 80px desktop) + SSB board bib */}
+                <div className="mt-3 flex items-center gap-3.5">
                   {story.photo ? (
-                    <Image
-                      src={story.photo}
-                      alt={story.photoAlt ?? `${story.name}, recommended R2R aspirant`}
-                      width={64}
-                      height={64}
-                      loading="lazy"
-                      className={`h-16 w-16 shrink-0 rounded-full border border-[var(--border-light)] object-cover ${
-                        story.photoPosition ?? "object-top"
-                      }`}
-                    />
+                    <div className="relative shrink-0">
+                      <Image
+                        src={story.photo}
+                        alt={story.photoAlt ?? `${story.name}, recommended R2R aspirant`}
+                        width={80}
+                        height={80}
+                        loading="lazy"
+                        className={`h-[72px] w-[72px] rounded-full border border-[var(--border-light)] object-cover md:h-20 md:w-20 ${
+                          story.photoPosition ?? "object-top"
+                        }`}
+                      />
+                      {story.boardNumber ? (
+                        <span
+                          aria-label={`${story.boardNumber} SSB`}
+                          className="absolute -bottom-1 -right-1 rounded-md border border-[var(--ink-navy)]/30 bg-white px-2 py-0.5 text-[13px] font-extrabold leading-none tracking-tight text-[var(--ink-navy)] shadow-xs"
+                        >
+                          {story.boardNumber}
+                        </span>
+                      ) : null}
+                    </div>
                   ) : null}
                   <div>
                     <h3 className="font-serif-display text-2xl font-semibold text-[var(--ink-navy)]">

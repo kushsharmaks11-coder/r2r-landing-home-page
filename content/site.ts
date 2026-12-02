@@ -483,6 +483,7 @@ export const siteConfig = {
         photo: "/images/story-ayush-tomar.jpg" as string | null,
         photoAlt: "Ayush Tomar in SSB chest number bib after recommendation" as string | null,
         photoPosition: "object-[50%_28%]",
+        boardNumber: "31" as string | null,
         outcomeTag: "Recommended · 2nd attempt",
         historyTag: "CDS 1 2026 (OTA) · 31 SSB",
         outcomeLine: "Consistent preparation and practising unfamiliar tasks built confidence.",
@@ -495,6 +496,7 @@ export const siteConfig = {
         photo: "/images/story-ankit-dhaka.jpg" as string | null,
         photoAlt: "Ankit Dhaka in SSB chest number bib after recommendation" as string | null,
         photoPosition: "object-top",
+        boardNumber: "11" as string | null,
         outcomeTag: "Recommended · 7th attempt",
         historyTag: "5 consecutive screen-outs · Gap year",
         outcomeLine: "Learned to explain his degree and gap year honestly in the PI.",
@@ -507,6 +509,7 @@ export const siteConfig = {
         photo: "/images/story-gaurav-sharma.webp" as string | null,
         photoAlt: "Gaurav Sharma at 32 SSB after recommendation" as string | null,
         photoPosition: "object-[26%_22%]",
+        boardNumber: "32" as string | null,
         outcomeTag: "Recommended · 7th attempt",
         historyTag: "12 yrs Indian Army · 32 SSB",
         outcomeLine: "Embraced self-awareness alongside 12 years of service experience.",
@@ -749,7 +752,7 @@ export const siteConfig = {
 
   finalCta: {
     eyebrow: "Take the first step",
-    headline: "Your journey deserves personal guidance.",
+    headline: "Walk in knowing what to fix.",
     support:
       "Say hi on WhatsApp. We'll understand where you are and set up a call with a mentor.",
     primaryCtaLabel: "Connect with us",

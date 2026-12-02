@@ -158,12 +158,29 @@ details.r2r-faq[open] .r2r-faq-chevron {
   }
 }
 
+@keyframes r2r-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .r2r-nudge-arrow {
     animation: r2r-nudge-down 2.2s ease-in-out infinite;
   }
   .r2r-compass-spin {
     animation: r2r-compass-spin 90s linear infinite;
+  }
+  .r2r-marquee-track {
+    animation: r2r-marquee 40s linear infinite;
+  }
+  .r2r-marquee-wrap:hover .r2r-marquee-track,
+  .r2r-marquee-wrap:focus-within .r2r-marquee-track,
+  .r2r-marquee-wrap[data-paused="true"] .r2r-marquee-track {
+    animation-play-state: paused;
   }
 }
 
@@ -173,8 +190,19 @@ details.r2r-faq[open] .r2r-faq-chevron {
     transition: none;
   }
   .r2r-nudge-arrow,
-  .r2r-compass-spin {
+  .r2r-compass-spin,
+  .r2r-marquee-track {
     animation: none;
+  }
+  .r2r-marquee-wrap {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .r2r-marquee-wrap::-webkit-scrollbar {
+    display: none;
+  }
+  .r2r-marquee-dup {
+    display: none;
   }
 }
 

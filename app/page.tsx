@@ -3,7 +3,6 @@ import { Navbar } from "@/components/sections/Navbar";
 import { Hero } from "@/components/sections/Hero";
 import { ProofStrip } from "@/components/sections/ProofStrip";
 import { ProblemSection } from "@/components/sections/ProblemSection";
-import { WorkshopBannerSection } from "@/components/sections/WorkshopBannerSection";
 import { DifferenceSection } from "@/components/sections/DifferenceSection";
 import { ProgrammesSection } from "@/components/sections/ProgrammesSection";
 import { StoriesSection } from "@/components/sections/StoriesSection";
@@ -141,7 +140,6 @@ export default function HomePage() {
         <Hero />
         <ProofStrip />
         <ProblemSection />
-        <WorkshopBannerSection />
         <DifferenceSection />
         <ProgrammesSection />
         <StoriesSection />

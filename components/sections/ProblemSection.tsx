@@ -5,6 +5,7 @@ import Image from "next/image";
 import { ArrowDown, BookOpen, Filter, RotateCw } from "lucide-react";
 import { siteConfig } from "@/content/site";
 import { Container } from "@/components/shared/Container";
+import { SwipeCarousel } from "@/components/shared/SwipeCarousel";
 
 const STAGE_META = {
   "First Attempt": {
@@ -24,7 +25,7 @@ const STAGE_META = {
 export function ProblemSection() {
   const { eyebrow, headline, voices, image, bridgeCtaLabel } = siteConfig.problemSection;
 
-  const listRef = useRef<HTMLUListElement>(null);
+  const listRef = useRef<HTMLDivElement>(null);
   const [inView, setInView] = useState(false);
 
   useEffect(() => {
@@ -66,62 +67,67 @@ export function ProblemSection() {
           </h2>
         </div>
 
-        {/* Aligned 2-Column Split: 3 Staggered Cards Left / Flush Photo Right */}
+        {/* Aligned 2-Column Split: Mobile Swipe Carousel / 3 Staggered Cards Left on Desktop */}
         <div className="mt-6 grid gap-6 lg:mt-10 lg:grid-cols-12 lg:items-stretch lg:gap-10">
           {/* Cards Column */}
-          <ul
+          <div
             ref={listRef}
-            className={`flex flex-col justify-between gap-3.5 lg:col-span-7 ${
-              inView ? "r2r-in-view" : ""
-            }`}
+            className={`min-w-0 lg:col-span-7 ${inView ? "r2r-in-view" : ""}`}
           >
-            {voices.map((item, idx) => {
-              const meta = STAGE_META[item.stage as keyof typeof STAGE_META];
-              const StageIcon = meta.Icon;
+            <SwipeCarousel
+              label="Common SSB preparation challenges"
+              slideLabels={voices.map((v) => v.stage)}
+              desktopGridClassName="md:flex md:flex-col md:justify-between md:gap-3.5 md:h-full"
+              className="h-full"
+            >
+              {voices.map((item, idx) => {
+                const meta = STAGE_META[item.stage as keyof typeof STAGE_META];
+                const StageIcon = meta.Icon;
 
-              return (
-                <li
-                  key={item.stage}
-                  style={{
-                    transitionDelay: inView ? `${idx * 120}ms` : "0ms",
-                  }}
-                  className={`group relative overflow-hidden rounded-xl border border-[var(--border-light)] border-l-4 border-l-[var(--accent-laurel)] bg-white px-4 py-4 shadow-[0_2px_8px_rgba(15,30,46,0.06)] transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 hover:border-[var(--accent-laurel)]/50 hover:shadow-md motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none sm:px-5 sm:py-5 ${
-                    inView ? "translate-y-0 opacity-100" : "translate-y-5 opacity-0"
-                  }`}
-                >
-                  {/* Faint Oversized Editorial Quote Mark */}
-                  <span
-                    aria-hidden="true"
-                    className="pointer-events-none absolute right-4 top-1 select-none font-serif-display text-6xl leading-none text-[var(--ink-navy)]/[0.06]"
+                return (
+                  <article
+                    key={item.stage}
+                    style={{
+                      transitionDelay: inView ? `${idx * 120}ms` : "0ms",
+                    }}
+                    className={`group relative h-full overflow-hidden rounded-xl border border-[var(--border-light)] border-l-4 border-l-[var(--accent-laurel)] bg-white px-4 py-4 shadow-[0_2px_8px_rgba(15,30,46,0.06)] transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 hover:border-[var(--accent-laurel)]/50 hover:shadow-md motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none sm:px-5 sm:py-5 ${
+                      inView ? "translate-y-0 opacity-100" : "translate-y-5 opacity-0"
+                    }`}
                   >
-                    &ldquo;
-                  </span>
-
-                  <div className="relative z-10 flex flex-col gap-2.5 sm:flex-row sm:items-baseline sm:gap-4">
+                    {/* Faint Oversized Editorial Quote Mark */}
                     <span
-                      className={`inline-flex w-fit shrink-0 items-center gap-1.5 rounded-full px-3 py-1 text-[13px] font-bold uppercase tracking-[0.06em] ${meta.pillClass}`}
+                      aria-hidden="true"
+                      className="pointer-events-none absolute right-4 top-1 select-none font-serif-display text-6xl leading-none text-[var(--ink-navy)]/[0.06]"
                     >
-                      <StageIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                      <span>{item.stage}</span>
+                      &ldquo;
                     </span>
 
-                    <p className="font-serif-display text-[1.0625rem] leading-[1.55] text-[var(--ink-navy)] sm:text-[1.1875rem]">
-                      &ldquo;{item.before}
-                      <mark
-                        style={{
-                          transitionDelay: inView ? `${idx * 120 + 140}ms` : "0ms",
-                        }}
-                        className="r2r-highlight"
+                    <div className="relative z-10 flex flex-col gap-2.5 sm:flex-row sm:items-baseline sm:gap-4">
+                      <span
+                        className={`inline-flex w-fit shrink-0 items-center gap-1.5 rounded-full px-3 py-1 text-[13px] font-bold uppercase tracking-[0.06em] ${meta.pillClass}`}
                       >
-                        {item.highlight}
-                      </mark>
-                      {item.after}&rdquo;
-                    </p>
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
+                        <StageIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                        <span>{item.stage}</span>
+                      </span>
+
+                      <p className="font-serif-display text-[1.0625rem] leading-[1.55] text-[var(--ink-navy)] sm:text-[1.1875rem]">
+                        &ldquo;{item.before}
+                        <mark
+                          style={{
+                            transitionDelay: inView ? `${idx * 120 + 140}ms` : "0ms",
+                          }}
+                          className="r2r-highlight"
+                        >
+                          {item.highlight}
+                        </mark>
+                        {item.after}&rdquo;
+                      </p>
+                    </div>
+                  </article>
+                );
+              })}
+            </SwipeCarousel>
+          </div>
 
           {/* Flush-Aligned Classroom Reflection Photo */}
           <div className="flex flex-col lg:col-span-5">
