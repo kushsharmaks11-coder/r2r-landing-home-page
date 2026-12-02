@@ -65,8 +65,7 @@ export const siteConfig = {
   hero: {
     eyebrow: "Where Every Student Matters",
     headline: "Your SSB journey is personal. Your preparation should be too.",
-    subheadline:
-      "Small offline batches, 1:1 mentor time and honest feedback on your own responses — so you know exactly what's holding you back.",
+    subheadline: "Small batches. 1:1 feedback on your responses.",
     primaryCtaLabel: "Connect with us",
     secondaryCtaLabel: "Explore Programmes",
     /** [TO CONFIRM] Confirm with R2R that the first WhatsApp chat/call is free */
@@ -126,7 +125,7 @@ export const siteConfig = {
 
   problemSection: {
     eyebrow: "Sound familiar?",
-    headline: "Preparing for SSB is hard. Knowing what to improve is harder.",
+    headline: "Effort isn't the problem. Blind spots are.",
     intro: "Most aspirants aren't short on effort. They're short on specific feedback.",
     voices: [
       {
@@ -157,7 +156,7 @@ export const siteConfig = {
 
   differentiatorsSection: {
     eyebrow: "The R2R Difference",
-    headline: "No two aspirants are the same. Neither is our mentoring.",
+    headline: "Built for your story, not templates.",
     subheadline: "Three commitments. Every session focused on you.",
     onlineFootnote: "Online batches: limited seats, so everyone gets live speaking time.",
     items: [
