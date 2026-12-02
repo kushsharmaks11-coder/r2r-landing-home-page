@@ -593,10 +593,11 @@ export const siteConfig = {
     eyebrow: "Independent Reviews",
     headline: "5.0 ★ based on 148 Google reviews.",
     googleProfileUrl: "https://maps.google.com/?cid=15046473334606419740",
-    /** TODO: OWNER CONTENT — add verified Google review dates when available; hidden if null */
+    /** TODO: OWNER CONTENT — add verified Google review dates and real reviewer avatar paths (public/images/...) when available */
     reviews: [
       {
         author: "Dipanshu",
+        avatarUrl: null as string | null,
         source: "Google review",
         date: null as string | null,
         excerpt:
@@ -604,6 +605,7 @@ export const siteConfig = {
       },
       {
         author: "Kaushal",
+        avatarUrl: null as string | null,
         source: "Google review",
         date: null as string | null,
         excerpt:
@@ -611,6 +613,7 @@ export const siteConfig = {
       },
       {
         author: "Sneha",
+        avatarUrl: null as string | null,
         source: "Google review",
         date: null as string | null,
         excerpt:

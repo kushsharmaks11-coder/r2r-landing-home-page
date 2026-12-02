@@ -64,7 +64,7 @@ function FounderVideoSlot({ videoId, title }: { videoId: string; title: string }
 }
 
 export function MentorsSection() {
-  const { eyebrow, headline, subheadline, founderVideo, mentors } = siteConfig.mentorsSection;
+  const { eyebrow, headline, founderVideo, mentors } = siteConfig.mentorsSection;
 
   return (
     <section
@@ -83,7 +83,6 @@ export function MentorsSection() {
           >
             {headline}
           </h2>
-          <p className="mt-2.5 text-base leading-[1.6] text-[var(--ink-body)]">{subheadline}</p>
         </Reveal>
 
         {/* Optional 60s Founder Video Slot (hidden unless founderVideo.videoId is set) */}

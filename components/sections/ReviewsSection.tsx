@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ArrowUpRight, Star } from "lucide-react";
 import { siteConfig } from "@/content/site";
 import { Container } from "@/components/shared/Container";
@@ -103,12 +104,23 @@ export function ReviewsSection() {
 
               <footer className="mt-4 flex items-center justify-between gap-2 border-t border-[var(--border-dark)] pt-2 text-[13px] text-slate-300">
                 <div className="flex items-center gap-2.5">
-                  <span
-                    aria-hidden="true"
-                    className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[var(--accent-laurel)] text-sm font-bold text-white"
-                  >
-                    {review.author.charAt(0).toUpperCase()}
-                  </span>
+                  {review.avatarUrl ? (
+                    <Image
+                      src={review.avatarUrl}
+                      alt={`${review.author} Google profile photo`}
+                      width={32}
+                      height={32}
+                      loading="lazy"
+                      className="h-8 w-8 shrink-0 rounded-full border border-[var(--border-dark)] object-cover"
+                    />
+                  ) : (
+                    <span
+                      aria-hidden="true"
+                      className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[var(--accent-laurel)] text-sm font-bold text-white"
+                    >
+                      {review.author.charAt(0).toUpperCase()}
+                    </span>
+                  )}
                   <div>
                     <span className="block text-sm font-semibold text-white">{review.author}</span>
                     {review.date ? (
