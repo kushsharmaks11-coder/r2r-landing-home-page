@@ -148,9 +148,21 @@ details.r2r-faq[open] .r2r-faq-chevron {
   }
 }
 
+@keyframes r2r-compass-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .r2r-nudge-arrow {
     animation: r2r-nudge-down 2.2s ease-in-out infinite;
+  }
+  .r2r-compass-spin {
+    animation: r2r-compass-spin 90s linear infinite;
   }
 }
 
@@ -159,31 +171,42 @@ details.r2r-faq[open] .r2r-faq-chevron {
     background-size: 100% 100%;
     transition: none;
   }
-  .r2r-nudge-arrow {
+  .r2r-nudge-arrow,
+  .r2r-compass-spin {
     animation: none;
   }
 }
 
 /* Subtle architectural coordinate dot-matrix for light hero background */
 .r2r-bg-dots {
-  background-image: radial-gradient(rgba(15, 30, 46, 0.13) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(15, 30, 46, 0.16) 1.15px, transparent 1.15px);
   background-size: 24px 24px;
-  mask-image: radial-gradient(ellipse 80% 70% at 50% 35%, #000 35%, transparent 100%);
-  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 35%, #000 35%, transparent 100%);
+  mask-image: radial-gradient(ellipse 85% 75% at 50% 35%, #000 40%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 35%, #000 40%, transparent 100%);
+}
+
+/* Fine editorial hairline grid for alternating cream/sand bands */
+.r2r-bg-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 30, 46, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 30, 46, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: radial-gradient(ellipse 90% 80% at 50% 50%, #000 45%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 90% 80% at 50% 50%, #000 45%, transparent 100%);
 }
 
 /* Soft ambient radial wash for deep navy bands */
 .r2r-navy-glow {
   background-image:
-    radial-gradient(ellipse 55% 60% at 15% 15%, rgba(23, 94, 49, 0.22), transparent 65%),
-    radial-gradient(ellipse 45% 50% at 88% 80%, rgba(228, 182, 73, 0.08), transparent 65%);
+    radial-gradient(ellipse 58% 62% at 15% 15%, rgba(23, 94, 49, 0.28), transparent 65%),
+    radial-gradient(ellipse 48% 55% at 88% 82%, rgba(228, 182, 73, 0.13), transparent 65%);
 }
 
 /* Warm daylight studio mesh wash for cream surfaces */
 .r2r-paper-mesh {
   background-image:
-    radial-gradient(ellipse 50% 45% at 12% 20%, rgba(228, 182, 73, 0.11), transparent 70%),
-    radial-gradient(ellipse 50% 55% at 85% 35%, rgba(23, 94, 49, 0.065), transparent 70%);
+    radial-gradient(ellipse 55% 48% at 10% 18%, rgba(228, 182, 73, 0.17), transparent 70%),
+    radial-gradient(ellipse 52% 58% at 88% 32%, rgba(23, 94, 49, 0.085), transparent 70%);
 }
 
 /* Layered multi-stop elevation for light surface cards */

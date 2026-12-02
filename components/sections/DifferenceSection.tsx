@@ -59,9 +59,10 @@ export function DifferenceSection() {
     <section
       id="difference"
       aria-labelledby="difference-heading"
-      className="border-y border-[var(--border-light)] bg-[var(--bg-sand)] py-9 md:py-20"
+      className="relative overflow-hidden border-y border-[var(--border-light)] bg-[var(--bg-sand)] py-9 md:py-20"
     >
-      <Container>
+      <div aria-hidden="true" className="r2r-bg-grid pointer-events-none absolute inset-0" />
+      <Container className="relative z-10">
         <div
           ref={sectionRef}
           className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end"
@@ -140,8 +141,8 @@ export function DifferenceSection() {
               style={{
                 transitionDelay: inView ? `${index * 100}ms` : "0ms",
               }}
-              className={`r2r-card-elevated flex h-full flex-col overflow-hidden rounded-2xl border border-[var(--border-light)] bg-white transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-[var(--accent-laurel)]/45 motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none ${
-                inView ? "translate-y-0 opacity-100" : "translate-y-3 opacity-95"
+              className={`r2r-card-elevated flex h-full flex-col overflow-hidden rounded-2xl border border-[var(--border-light)] bg-white transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 hover:border-[var(--accent-laurel)]/45 motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none ${
+                inView ? "translate-y-0 opacity-100" : "translate-y-5 opacity-0"
               }`}
             >
               {/* Compact 16:9 Photo on Mobile, 4:3 on Desktop */}

@@ -5,6 +5,7 @@ import { ChevronDown } from "lucide-react";
 import { siteConfig } from "@/content/site";
 import { trackEvent } from "@/lib/analytics";
 import { Container } from "@/components/shared/Container";
+import { Reveal } from "@/components/shared/MotionPrimitives";
 
 const INITIAL_FAQ_COUNT = 4;
 
@@ -19,11 +20,11 @@ export function FaqSection() {
     <section
       id="faq"
       aria-labelledby="faq-heading"
-      className="bg-[var(--bg-paper)] py-9 md:py-20"
+      className="r2r-paper-mesh relative overflow-hidden bg-[var(--bg-paper)] py-9 md:py-20"
     >
-      <Container>
+      <Container className="relative z-10">
         <div className="grid gap-8 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:col-span-4">
+          <Reveal className="lg:col-span-4">
             <div className="lg:sticky lg:top-24">
               <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-laurel)]">
                 {eyebrow}
@@ -38,7 +39,7 @@ export function FaqSection() {
                 Fees, batch size, guarantees — answered straight.
               </p>
             </div>
-          </div>
+          </Reveal>
 
           <div className="lg:col-span-8">
             <div className="divide-y divide-[var(--border-light)] rounded-2xl border border-[var(--border-light)] bg-white">

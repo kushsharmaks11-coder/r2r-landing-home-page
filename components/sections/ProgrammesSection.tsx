@@ -6,6 +6,7 @@ import { formatINR, isBatchDateUpcoming, siteConfig } from "@/content/site";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
 import { trackEvent } from "@/lib/analytics";
 import { Container } from "@/components/shared/Container";
+import { Reveal } from "@/components/shared/MotionPrimitives";
 
 export function ProgrammesSection() {
   const { eyebrow, headline, offlineComplete, liveOnlineComplete } = siteConfig.programmesSection;
@@ -19,8 +20,9 @@ export function ProgrammesSection() {
       aria-labelledby="programmes-heading"
       className="r2r-paper-mesh relative overflow-hidden bg-[var(--bg-paper)] py-9 md:py-20"
     >
+      <div aria-hidden="true" className="r2r-bg-dots pointer-events-none absolute inset-0 opacity-65" />
       <Container className="relative z-10">
-        <div className="max-w-2xl">
+        <Reveal className="max-w-2xl">
           <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-laurel)]">
             {eyebrow}
           </p>
@@ -30,7 +32,7 @@ export function ProgrammesSection() {
           >
             {headline}
           </h2>
-        </div>
+        </Reveal>
 
         {/* Mobile Segmented Batch Switcher (< 1024px) */}
         <div

@@ -22,7 +22,7 @@ export function Hero() {
         aria-hidden="true"
         viewBox="0 0 400 400"
         fill="none"
-        className="pointer-events-none absolute -right-20 -top-16 hidden h-[440px] w-[440px] text-[var(--ink-navy)]/[0.045] lg:block"
+        className="r2r-compass-spin pointer-events-none absolute -right-20 -top-16 hidden h-[440px] w-[440px] text-[var(--ink-navy)]/[0.06] lg:block"
       >
         <circle cx="200" cy="200" r="180" stroke="currentColor" strokeWidth="1" strokeDasharray="4 6" />
         <circle cx="200" cy="200" r="132" stroke="currentColor" strokeWidth="1" />

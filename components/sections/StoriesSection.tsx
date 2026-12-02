@@ -5,6 +5,7 @@ import { ArrowUpRight, BookOpen } from "lucide-react";
 import { siteConfig } from "@/content/site";
 import { trackEvent } from "@/lib/analytics";
 import { Container } from "@/components/shared/Container";
+import { Reveal } from "@/components/shared/MotionPrimitives";
 import { SwipeCarousel } from "@/components/shared/SwipeCarousel";
 
 export function StoriesSection() {
@@ -14,10 +15,11 @@ export function StoriesSection() {
     <section
       id="stories"
       aria-labelledby="stories-heading"
-      className="border-y border-[var(--border-light)] bg-[var(--bg-sand)] py-7 md:py-20"
+      className="relative overflow-hidden border-y border-[var(--border-light)] bg-[var(--bg-sand)] py-7 md:py-20"
     >
-      <Container>
-        <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+      <div aria-hidden="true" className="r2r-bg-grid pointer-events-none absolute inset-0" />
+      <Container className="relative z-10">
+        <Reveal className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-laurel)]">
               {eyebrow}
@@ -46,7 +48,7 @@ export function StoriesSection() {
             <span>Explore all R2R blogs</span>
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </a>
-        </div>
+        </Reveal>
 
         {/* 3 Story Cards in Swipe Carousel on Mobile / 3 Columns on Desktop */}
         <SwipeCarousel
