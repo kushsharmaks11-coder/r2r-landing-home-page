@@ -216,8 +216,15 @@ details.r2r-faq[open] .r2r-faq-chevron {
 /* Warm daylight studio mesh wash for cream surfaces */
 .r2r-paper-mesh {
   background-image:
-    radial-gradient(ellipse 58% 52% at 10% 18%, rgba(228, 182, 73, 0.24), transparent 70%),
-    radial-gradient(ellipse 54% 58% at 88% 32%, rgba(23, 94, 49, 0.12), transparent 70%);
+    radial-gradient(ellipse 60% 55% at 10% 18%, rgba(228, 182, 73, 0.28), transparent 68%),
+    radial-gradient(ellipse 56% 60% at 88% 30%, rgba(23, 94, 49, 0.14), transparent 68%);
+}
+
+/* Soft sage-mint ambient wash for Stories section */
+.r2r-sage-mesh {
+  background-image:
+    radial-gradient(ellipse 55% 55% at 12% 15%, rgba(23, 94, 49, 0.14), transparent 68%),
+    radial-gradient(ellipse 50% 50% at 88% 82%, rgba(228, 182, 73, 0.18), transparent 68%);
 }
 
 /* Layered multi-stop elevation for light surface cards */

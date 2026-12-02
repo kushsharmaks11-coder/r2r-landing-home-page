@@ -15,9 +15,9 @@ export function StoriesSection() {
     <section
       id="stories"
       aria-labelledby="stories-heading"
-      className="relative overflow-hidden border-y border-[var(--border-light)] bg-[var(--bg-sand)] py-7 md:py-20"
+      className="r2r-sage-mesh relative overflow-hidden border-y border-[#c7dbcd] bg-[#e4efe7] py-7 md:py-20"
     >
-      <div aria-hidden="true" className="r2r-bg-grid pointer-events-none absolute inset-0" />
+      <div aria-hidden="true" className="r2r-bg-grid pointer-events-none absolute inset-0 opacity-75" />
       <Container className="relative z-10">
         <Reveal className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div className="max-w-2xl">

@@ -79,13 +79,15 @@ export function ProgrammesSection() {
               className="absolute inset-x-0 top-0 h-[3px] bg-gradient-to-r from-[var(--accent-laurel)] via-[#2d7a47] to-[var(--accent-gold)]"
             />
             <div>
-              <span className="inline-flex rounded-full bg-[var(--accent-laurel-soft)] px-3 py-1 text-[13px] font-semibold text-[var(--accent-laurel)]">
-                {offlineComplete.badge}
-              </span>
+              <div className="-mx-5 -mt-5 mb-4 border-b border-[#175e31]/15 bg-gradient-to-r from-[#e8f3ec] via-[#f0f7f2] to-[#faf7f0] px-5 pb-4 pt-6 sm:-mx-7 sm:-mt-7 sm:px-7 sm:pt-7">
+                <span className="inline-flex rounded-full bg-white px-3 py-1 text-[13px] font-semibold text-[var(--accent-laurel)] shadow-xs">
+                  {offlineComplete.badge}
+                </span>
 
-              <h3 className="mt-3 font-serif-display text-2xl font-semibold text-[var(--ink-navy)]">
-                {offlineComplete.title}
-              </h3>
+                <h3 className="mt-3 font-serif-display text-2xl font-semibold text-[var(--ink-navy)]">
+                  {offlineComplete.title}
+                </h3>
+              </div>
 
               {/* Pricing (Fee terms preserved) */}
               <div className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1 border-b border-[var(--border-light)] pb-3.5">
@@ -144,30 +146,36 @@ export function ProgrammesSection() {
 
           {/* Flagship 2: Live Online Complete SSB Batch */}
           <article
-            className={`r2r-card-elevated flex-col justify-between rounded-2xl border border-[var(--border-light)] bg-white p-5 transition-shadow sm:p-7 ${
+            className={`r2r-card-elevated relative flex-col justify-between overflow-hidden rounded-2xl border border-[#0f1e2e]/15 bg-white p-5 transition-shadow sm:p-7 ${
               mobileBatch === "online" ? "flex" : "hidden lg:flex"
             }`}
           >
+            <div
+              aria-hidden="true"
+              className="absolute inset-x-0 top-0 h-[3px] bg-gradient-to-r from-[var(--ink-navy)] via-[#2c4a6b] to-[var(--accent-gold)]"
+            />
             <div>
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex rounded-full bg-[var(--bg-sand)] px-3 py-1 text-[13px] font-semibold text-[var(--ink-navy)]">
-                  {liveOnlineComplete.badge}
-                </span>
-                {onlineDateActive ? (
-                  <span className="inline-flex rounded-full bg-[var(--accent-laurel-soft)] px-3 py-1 text-[13px] font-semibold text-[var(--accent-laurel)]">
-                    Starts {liveOnlineComplete.nextBatch.displayLabel}
+              <div className="-mx-5 -mt-5 mb-4 border-b border-[#0f1e2e]/10 bg-gradient-to-r from-[#edf2f7] via-[#f4f7fb] to-[#faf7f0] px-5 pb-4 pt-6 sm:-mx-7 sm:-mt-7 sm:px-7 sm:pt-7">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="inline-flex rounded-full bg-white px-3 py-1 text-[13px] font-semibold text-[var(--ink-navy)] shadow-xs">
+                    {liveOnlineComplete.badge}
                   </span>
-                ) : null}
-                {liveOnlineComplete.nextBatch.seatsLeft ? (
-                  <span className="inline-flex rounded-full bg-amber-100 px-3 py-1 text-[13px] font-semibold text-amber-900">
-                    {liveOnlineComplete.nextBatch.seatsLeft}
-                  </span>
-                ) : null}
-              </div>
+                  {onlineDateActive ? (
+                    <span className="inline-flex rounded-full bg-[var(--accent-laurel-soft)] px-3 py-1 text-[13px] font-semibold text-[var(--accent-laurel)]">
+                      Starts {liveOnlineComplete.nextBatch.displayLabel}
+                    </span>
+                  ) : null}
+                  {liveOnlineComplete.nextBatch.seatsLeft ? (
+                    <span className="inline-flex rounded-full bg-amber-100 px-3 py-1 text-[13px] font-semibold text-amber-900">
+                      {liveOnlineComplete.nextBatch.seatsLeft}
+                    </span>
+                  ) : null}
+                </div>
 
-              <h3 className="mt-3 font-serif-display text-2xl font-semibold text-[var(--ink-navy)]">
-                {liveOnlineComplete.title}
-              </h3>
+                <h3 className="mt-3 font-serif-display text-2xl font-semibold text-[var(--ink-navy)]">
+                  {liveOnlineComplete.title}
+                </h3>
+              </div>
 
               {/* Pricing (Fee terms preserved) */}
               <div className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1 border-b border-[var(--border-light)] pb-3.5">

@@ -76,9 +76,9 @@ export function Hero() {
           <div className="relative lg:col-span-6">
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -inset-2 hidden rounded-3xl bg-gradient-to-br from-[var(--accent-laurel)]/12 via-transparent to-[var(--accent-gold)]/15 blur-xl sm:block"
+              className="pointer-events-none absolute -inset-3 rounded-3xl bg-gradient-to-br from-[#175e31]/25 via-[#e4b649]/25 to-[#0f1e2e]/15 blur-2xl"
             />
-            <div className="relative overflow-hidden rounded-2xl border border-[var(--border-light)] bg-[var(--ink-navy)] shadow-[0_18px_40px_-18px_rgba(15,30,46,0.28)] ring-1 ring-white/50">
+            <div className="relative overflow-hidden rounded-2xl border border-white/80 bg-[var(--ink-navy)] shadow-[0_22px_48px_-16px_rgba(15,30,46,0.34)] ring-1 ring-[#175e31]/15">
               <Image
                 src={siteConfig.hero.image.src}
                 alt={siteConfig.hero.image.alt}
