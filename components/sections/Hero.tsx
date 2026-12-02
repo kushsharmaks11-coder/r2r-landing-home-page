@@ -43,10 +43,12 @@ export function Hero() {
               id="hero-heading"
               className="mt-3 font-serif-display text-[1.875rem] font-semibold leading-[1.13] tracking-[-0.02em] text-[var(--ink-navy)] sm:mt-4 sm:text-[2.75rem] lg:text-[3.25rem]"
             >
-              Your SSB journey is{" "}
-              <em className="italic text-[var(--accent-laurel)]">personal</em>. Your{" "}
-              <em className="italic text-[var(--accent-laurel)]">preparation</em>{" "}
-              should be too.
+              <em className="italic text-[var(--accent-laurel)]">SSB</em> rejects{" "}
+              <em className="italic text-[var(--accent-laurel)]">scripts</em>. It selects{" "}
+              <em className="italic text-[var(--accent-laurel)] underline decoration-[var(--accent-gold)] decoration-2 underline-offset-4">
+                you
+              </em>
+              .
             </h1>
 
             <p className="mt-2.5 max-w-[60ch] text-[15px] leading-[1.52] text-[var(--ink-body)] sm:mt-4 sm:text-[1.0625rem] sm:leading-[1.6]">

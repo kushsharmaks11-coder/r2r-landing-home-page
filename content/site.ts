@@ -64,7 +64,7 @@ export const siteConfig = {
 
   hero: {
     eyebrow: "Where Every Student Matters",
-    headline: "Your SSB journey is personal. Your preparation should be too.",
+    headline: "SSB rejects scripts. It selects you.",
     subheadline: "Small batches. 1:1 feedback on your responses.",
     primaryCtaLabel: "Connect with us",
     secondaryCtaLabel: "Explore Programmes",
