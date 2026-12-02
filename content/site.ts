@@ -162,8 +162,8 @@ export const siteConfig = {
     items: [
       {
         number: "01",
-        painFix: "Crowded hall → Small Delhi batch",
-        title: "Small batches built so you actually speak",
+        painFix: "No 50-seat crowds",
+        title: "Speak every day",
         chips: [
           { icon: "mic", label: "Speak daily" },
           { icon: "users", label: "GDs every session" },
@@ -177,8 +177,8 @@ export const siteConfig = {
       },
       {
         number: "02",
-        painFix: "Generic tips → 1:1 mentor context",
-        title: "Your story, gap years & background heard",
+        painFix: "No generic tips",
+        title: "Your story heard",
         chips: [
           { icon: "message", label: "Your context understood" },
           { icon: "compass", label: "Gap-year clarity" },
@@ -192,8 +192,8 @@ export const siteConfig = {
       },
       {
         number: "03",
-        painFix: "Blind repeats → Your own work reviewed",
-        title: "Direct feedback on TAT, GTO & Interview",
+        painFix: "No blind repeats",
+        title: "TAT, GTO & PI feedback",
         chips: [
           { icon: "clipboard", label: "TAT, WAT, SRT & SD reviewed" },
           { icon: "target", label: "Mock interview feedback" },
