@@ -1,8 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --bg-paper: #faf8f3;
-  --bg-sand: #f1ede3;
+  --bg-paper: #faf7f0;
+  --bg-sand: #ebe3d3;
+  --bg-forest: #0f261b;
   --bg-card: #ffffff;
   --ink-navy: #0f1e2e;
   --ink-deep: #09131d;
@@ -13,7 +14,7 @@
   --accent-laurel-soft: #e8f3ec;
   --accent-gold: #b88622;
   --accent-gold-light: #e4b649;
-  --border-light: #ddd6c7;
+  --border-light: #d8cfbe;
   --border-dark: #22364b;
 }
 
@@ -188,25 +189,35 @@ details.r2r-faq[open] .r2r-faq-chevron {
 /* Fine editorial hairline grid for alternating cream/sand bands */
 .r2r-bg-grid {
   background-image:
-    linear-gradient(to right, rgba(15, 30, 46, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(15, 30, 46, 0.04) 1px, transparent 1px);
+    linear-gradient(to right, rgba(15, 30, 46, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 30, 46, 0.065) 1px, transparent 1px);
   background-size: 40px 40px;
-  mask-image: radial-gradient(ellipse 90% 80% at 50% 50%, #000 45%, transparent 100%);
-  -webkit-mask-image: radial-gradient(ellipse 90% 80% at 50% 50%, #000 45%, transparent 100%);
+  mask-image: radial-gradient(ellipse 92% 85% at 50% 50%, #000 50%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 92% 85% at 50% 50%, #000 50%, transparent 100%);
+}
+
+/* Subtle tactical grid + warm gold glow for deep forest band */
+.r2r-forest-glow {
+  background-image:
+    radial-gradient(ellipse 55% 60% at 15% 15%, rgba(228, 182, 73, 0.16), transparent 65%),
+    radial-gradient(ellipse 50% 55% at 88% 85%, rgba(45, 122, 71, 0.28), transparent 65%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
 }
 
 /* Soft ambient radial wash for deep navy bands */
 .r2r-navy-glow {
   background-image:
-    radial-gradient(ellipse 58% 62% at 15% 15%, rgba(23, 94, 49, 0.28), transparent 65%),
-    radial-gradient(ellipse 48% 55% at 88% 82%, rgba(228, 182, 73, 0.13), transparent 65%);
+    radial-gradient(ellipse 58% 62% at 15% 15%, rgba(23, 94, 49, 0.32), transparent 65%),
+    radial-gradient(ellipse 48% 55% at 88% 82%, rgba(228, 182, 73, 0.16), transparent 65%);
 }
 
 /* Warm daylight studio mesh wash for cream surfaces */
 .r2r-paper-mesh {
   background-image:
-    radial-gradient(ellipse 55% 48% at 10% 18%, rgba(228, 182, 73, 0.17), transparent 70%),
-    radial-gradient(ellipse 52% 58% at 88% 32%, rgba(23, 94, 49, 0.085), transparent 70%);
+    radial-gradient(ellipse 58% 52% at 10% 18%, rgba(228, 182, 73, 0.24), transparent 70%),
+    radial-gradient(ellipse 54% 58% at 88% 32%, rgba(23, 94, 49, 0.12), transparent 70%);
 }
 
 /* Layered multi-stop elevation for light surface cards */

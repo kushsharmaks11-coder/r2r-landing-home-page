@@ -59,25 +59,25 @@ export function DifferenceSection() {
     <section
       id="difference"
       aria-labelledby="difference-heading"
-      className="relative overflow-hidden border-y border-[var(--border-light)] bg-[var(--bg-sand)] py-9 md:py-20"
+      className="relative overflow-hidden bg-[var(--bg-forest)] py-9 text-white md:py-20"
     >
-      <div aria-hidden="true" className="r2r-bg-grid pointer-events-none absolute inset-0" />
+      <div aria-hidden="true" className="r2r-forest-glow pointer-events-none absolute inset-0" />
       <Container className="relative z-10">
         <div
           ref={sectionRef}
           className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end"
         >
           <div className="max-w-xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-laurel)]">
+            <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-gold-light)]">
               {eyebrow}
             </p>
             <h2
               id="difference-heading"
-              className="mt-2.5 font-serif-display text-[1.625rem] font-semibold leading-[1.18] tracking-[-0.015em] text-[var(--ink-navy)] sm:text-[2.375rem]"
+              className="mt-2.5 font-serif-display text-[1.625rem] font-semibold leading-[1.18] tracking-[-0.015em] text-white sm:text-[2.375rem]"
             >
               {headline}
             </h2>
-            <p className="mt-2.5 text-base leading-[1.6] text-[var(--ink-body)]">{subheadline}</p>
+            <p className="mt-2.5 text-base leading-[1.6] text-slate-200">{subheadline}</p>
           </div>
 
           {/* 50 Seats vs. 15 Seats (You) Visual Comparison */}
@@ -133,6 +133,7 @@ export function DifferenceSection() {
           label="Three R2R mentoring commitments"
           slideLabels={items.map((i) => i.title)}
           desktopGridClassName="md:grid md:grid-cols-3 md:gap-6"
+          darkDots
           className="mt-7 lg:mt-10"
         >
           {items.map((item, index) => (
