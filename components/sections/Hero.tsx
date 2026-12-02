@@ -44,8 +44,9 @@ export function Hero() {
               className="mt-3 font-serif-display text-[1.875rem] font-semibold leading-[1.13] tracking-[-0.02em] text-[var(--ink-navy)] sm:mt-4 sm:text-[2.75rem] lg:text-[3.25rem]"
             >
               <em className="italic text-[var(--accent-laurel)]">SSB</em> rejects{" "}
-              <em className="italic text-[var(--accent-laurel)]">scripts</em>. It selects{" "}
-              <em className="italic text-[var(--accent-laurel)] underline decoration-[var(--accent-gold)] decoration-2 underline-offset-4">
+              <em className="font-extrabold italic text-[var(--accent-laurel)]">scripts</em>. It
+              selects{" "}
+              <em className="font-extrabold italic text-[var(--accent-laurel)] underline decoration-[var(--accent-gold)] decoration-2 underline-offset-4">
                 you
               </em>
               .
