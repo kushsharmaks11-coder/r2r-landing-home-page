@@ -600,7 +600,7 @@ export const siteConfig = {
     reviews: [
       {
         author: "Dipanshu",
-        avatarUrl: null as string | null,
+        avatarUrl: "/images/review-dipanshu.jpg" as string | null,
         source: "Google review",
         date: null as string | null,
         excerpt:
@@ -608,19 +608,19 @@ export const siteConfig = {
       },
       {
         author: "Kaushal",
-        avatarUrl: null as string | null,
+        avatarUrl: "/images/review-kaushal.jpg" as string | null,
         source: "Google review",
         date: null as string | null,
         excerpt:
           "Before coming here I was confused by misinformation. Here your shortcomings are discussed honestly—connecting major areas with TAT, WAT, SRT and SD made all the difference.",
       },
       {
-        author: "Sneha",
-        avatarUrl: null as string | null,
+        author: "Kamal Singh",
+        avatarUrl: "/images/review-kamal.jpg" as string | null,
         source: "Google review",
         date: null as string | null,
         excerpt:
-          "The environment is learning oriented. They address your individual issues by giving personal one-on-one attention and constructive interview feedback.",
+          "It was a great journey of learning many things, not only for SSB but also for life. Shashank sir really taught us psych and major areas that help in WAT, SD and Interview.",
       },
     ],
   },

@@ -108,15 +108,15 @@ export function ReviewsSection() {
                     <Image
                       src={review.avatarUrl}
                       alt={`${review.author} Google profile photo`}
-                      width={32}
-                      height={32}
+                      width={40}
+                      height={40}
                       loading="lazy"
-                      className="h-8 w-8 shrink-0 rounded-full border border-[var(--border-dark)] object-cover"
+                      className="h-10 w-10 shrink-0 rounded-full border border-[var(--border-dark)] object-cover"
                     />
                   ) : (
                     <span
                       aria-hidden="true"
-                      className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[var(--accent-laurel)] text-sm font-bold text-white"
+                      className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[var(--accent-laurel)] text-sm font-bold text-white"
                     >
                       {review.author.charAt(0).toUpperCase()}
                     </span>
