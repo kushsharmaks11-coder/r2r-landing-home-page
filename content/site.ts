@@ -239,7 +239,7 @@ export const siteConfig = {
 
   programmesSection: {
     eyebrow: "Find Your Path & Programmes",
-    headline: "Wherever you are in your SSB journey, there's a way forward.",
+    headline: "Choose your batch. Fees upfront.",
     subheadline:
       "Select your current stage to highlight the best starting point—all programmes and fees stay visible below.",
     personas: [

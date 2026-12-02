@@ -30,9 +30,6 @@ export function ProgrammesSection() {
           >
             {headline}
           </h2>
-          <p className="mt-2 text-base leading-[1.6] text-[var(--ink-body)]">
-            15-day Delhi classroom or live online batch — full fees and schedule upfront.
-          </p>
         </div>
 
         {/* Mobile Segmented Batch Switcher (< 1024px) */}
