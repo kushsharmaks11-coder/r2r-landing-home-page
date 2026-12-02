@@ -479,37 +479,40 @@ export const siteConfig = {
     /** TODO: OWNER CONTENT — student photos (with consent); set photo: null when unavailable */
     featured: [
       {
-        name: "Nitu",
-        photo: null as string | null,
-        photoAlt: null as string | null,
-        outcomeTag: "Recommended · 7th attempt",
-        historyTag: "4 screen-outs & 3 conference-outs",
-        outcomeLine: "Stopped relying on scripts and worked on her own responses.",
-        takeaway: "Feedback should build your judgement, not script dependence.",
+        name: "Ayush Tomar",
+        photo: "/images/story-ayush-tomar.jpg" as string | null,
+        photoAlt: "Ayush Tomar in SSB chest number bib after recommendation" as string | null,
+        photoPosition: "object-[50%_28%]",
+        outcomeTag: "Recommended · 2nd attempt",
+        historyTag: "CDS 1 2026 (OTA) · 31 SSB",
+        outcomeLine: "Consistent preparation and practising unfamiliar tasks built confidence.",
+        takeaway: "Consistent preparation and practising unfamiliar tasks build real confidence.",
         blogUrl:
-          "https://r2rssb.com/from-4-screen-outs-to-recommendation-nitus-journey-to-success-in-her-7th-ssb-attempt/",
-      },
-      {
-        name: "Abhishek",
-        photo: null as string | null,
-        photoAlt: null as string | null,
-        outcomeTag: "Recommended · 5th attempt",
-        historyTag: "AFCAT 2 2025 · Psychology batch + 1:1",
-        outcomeLine: "1:1 reviews showed the gaps in his own TAT and PI.",
-        takeaway: "Knowing theory isn't the same as applying it to your own answers.",
-        blogUrl:
-          "https://r2rssb.com/how-personalized-mentorship-helped-abhishek-earn-his-ssb-recommendation/",
+          "https://r2rssb.com/ayush-tomars-ssb-journey-from-nda-preparation-to-recommendation-in-his-2nd-attempt/",
       },
       {
         name: "Ankit Dhaka",
         photo: "/images/story-ankit-dhaka.jpg" as string | null,
         photoAlt: "Ankit Dhaka in SSB chest number bib after recommendation" as string | null,
+        photoPosition: "object-top",
         outcomeTag: "Recommended · 7th attempt",
         historyTag: "5 consecutive screen-outs · Gap year",
         outcomeLine: "Learned to explain his degree and gap year honestly in the PI.",
         takeaway: "Don't hide your story—understand it and explain it honestly.",
         blogUrl:
           "https://r2rssb.com/ankit-dhakas-ssb-journey-from-a-gap-year-in-bachelors-five-consecutive-screen-outs-to-recommendation-in-his-7th-attempt/",
+      },
+      {
+        name: "Gaurav Sharma",
+        photo: "/images/story-gaurav-sharma.webp" as string | null,
+        photoAlt: "Gaurav Sharma at 32 SSB after recommendation" as string | null,
+        photoPosition: "object-[26%_22%]",
+        outcomeTag: "Recommended · 7th attempt",
+        historyTag: "12 yrs Indian Army · 32 SSB",
+        outcomeLine: "Embraced self-awareness alongside 12 years of service experience.",
+        takeaway: "Know yourself. Authenticity is the strongest quality in the SSB.",
+        blogUrl:
+          "https://r2rssb.com/after-12-years-in-the-indian-army-gaurav-sharma-learned-the-one-thing-ssb-truly-demands/",
       },
     ],
     additionalStories: [

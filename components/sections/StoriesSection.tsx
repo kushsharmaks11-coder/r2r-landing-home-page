@@ -83,7 +83,9 @@ export function StoriesSection() {
                       width={64}
                       height={64}
                       loading="lazy"
-                      className="h-16 w-16 shrink-0 rounded-full border border-[var(--border-light)] object-cover object-top"
+                      className={`h-16 w-16 shrink-0 rounded-full border border-[var(--border-light)] object-cover ${
+                        story.photoPosition ?? "object-top"
+                      }`}
                     />
                   ) : null}
                   <div>
