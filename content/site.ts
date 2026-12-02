@@ -502,8 +502,8 @@ export const siteConfig = {
       },
       {
         name: "Ankit Dhaka",
-        photo: null as string | null,
-        photoAlt: null as string | null,
+        photo: "/images/story-ankit-dhaka.jpg" as string | null,
+        photoAlt: "Ankit Dhaka in SSB chest number bib after recommendation" as string | null,
         outcomeTag: "Recommended · 7th attempt",
         historyTag: "5 consecutive screen-outs · Gap year",
         outcomeLine: "Learned to explain his degree and gap year honestly in the PI.",
