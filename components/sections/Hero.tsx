@@ -41,14 +41,16 @@ export function Hero() {
 
             <h1
               id="hero-heading"
-              className="mt-3 font-serif-display text-[1.875rem] font-semibold leading-[1.13] tracking-[-0.02em] text-[var(--ink-navy)] sm:mt-4 sm:text-[2.75rem] lg:text-[3.25rem]"
+              className="mt-3 font-serif-display text-[2.125rem] font-bold leading-[1.14] tracking-[-0.025em] text-[var(--ink-navy)] sm:mt-4 sm:text-[3rem] lg:text-[3.5rem]"
             >
-              <em className="italic text-[var(--accent-laurel)]">SSB</em> rejects{" "}
-              <em className="font-extrabold italic text-[var(--accent-laurel)]">scripts</em>. It
-              selects{" "}
-              <em className="font-extrabold italic text-[var(--accent-laurel)] underline decoration-[var(--accent-gold)] decoration-2 underline-offset-4">
+              <span className="font-extrabold text-[var(--ink-navy)]">SSB</span> rejects{" "}
+              <mark className="inline-block rounded-md bg-[#F4E7C5] px-2 py-0.5 font-extrabold text-[var(--ink-navy)]">
+                scripts
+              </mark>
+              . It selects{" "}
+              <span className="inline-block rounded-lg bg-[var(--accent-laurel)] px-2.5 py-0.5 font-extrabold text-white shadow-xs">
                 you
-              </em>
+              </span>
               .
             </h1>
 

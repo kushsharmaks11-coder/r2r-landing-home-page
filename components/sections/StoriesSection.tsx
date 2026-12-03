@@ -86,9 +86,8 @@ export function StoriesSection() {
                         width={80}
                         height={80}
                         loading="lazy"
-                        className={`h-[72px] w-[72px] rounded-full border border-[var(--border-light)] object-cover md:h-20 md:w-20 ${
-                          story.photoPosition ?? "object-top"
-                        }`}
+                        className={`h-[72px] w-[72px] rounded-full border border-[var(--border-light)] object-cover md:h-20 md:w-20 ${story.photoPosition ?? "object-top"
+                          }`}
                       />
                       {story.boardNumber ? (
                         <span
