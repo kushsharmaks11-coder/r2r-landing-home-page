@@ -18,9 +18,9 @@ const sourceSerif = Source_Serif_4({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.brand.siteUrl),
-  title: "R2R (Road to Recommendation) — Personalised SSB Preparation in New Delhi & Online",
+  title: "R2R SSB Coaching Delhi — Small-Batch & Online SSB Prep",
   description:
-    "Small offline SSB batches (max 15 students) in Patel Nagar, New Delhi, and live online preparation with one-on-one mentor interaction and feedback on your own responses across Screening, Psychology, GTO, and Interview.",
+    "Small-batch (max 15) offline SSB coaching in Patel Nagar, New Delhi + live online mentoring for NDA, CDS, AFCAT, JAG & Coast Guard aspirants.",
   keywords: [
     "SSB preparation in Delhi",
     "SSB coaching in New Delhi",

@@ -48,6 +48,8 @@ function FounderVideoSlot({ videoId, title }: { videoId: string; title: string }
               <img
                 src={`https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`}
                 alt={title}
+                width={480}
+                height={360}
                 loading="lazy"
                 decoding="async"
                 className="h-full w-full object-cover opacity-75 transition-opacity group-hover:opacity-90"
@@ -77,6 +79,7 @@ export function MentorsSection() {
           <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-laurel)]">
             {eyebrow}
           </p>
+          {/* SEO: this h2 must stay ABOVE FounderVideoSlot, which contains an h3 */}
           <h2
             id="mentors-heading"
             className="mt-2.5 font-serif-display text-[1.625rem] font-semibold leading-[1.18] tracking-[-0.015em] text-[var(--ink-navy)] sm:text-[2.375rem]"

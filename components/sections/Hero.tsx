@@ -43,6 +43,9 @@ export function Hero() {
               id="hero-heading"
               className="mt-3 font-serif-display text-[2.125rem] font-bold leading-[1.14] tracking-[-0.025em] text-[var(--ink-navy)] sm:mt-4 sm:text-[3rem] lg:text-[3.5rem]"
             >
+              <span className="mb-1.5 block font-sans text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-laurel)]">
+                SSB Coaching in Delhi &amp; Online
+              </span>{" "}
               <span className="font-extrabold text-[var(--ink-navy)]">SSB</span> rejects{" "}
               <mark className="inline-block rounded-md bg-[#F4E7C5] px-2 py-0.5 font-extrabold text-[var(--ink-navy)]">
                 scripts

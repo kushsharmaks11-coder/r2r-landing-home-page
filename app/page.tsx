@@ -63,13 +63,8 @@ function buildStructuredData() {
           siteConfig.contact.socials.youtube,
           siteConfig.contact.socials.instagram,
           siteConfig.contact.socials.telegram,
+          siteConfig.contact.googleMapsUrl,
         ],
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: "5.0",
-          reviewCount: "148",
-          bestRating: "5",
-        },
       },
       {
         "@type": "Course",
