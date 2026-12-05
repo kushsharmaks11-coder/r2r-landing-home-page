@@ -90,9 +90,8 @@ export function ProblemSection() {
                     style={{
                       transitionDelay: inView ? `${idx * 120}ms` : "0ms",
                     }}
-                    className={`group relative h-full overflow-hidden rounded-xl border border-[var(--border-light)] border-l-4 border-l-[var(--accent-laurel)] bg-white px-4 py-4 shadow-[0_2px_8px_rgba(15,30,46,0.06)] transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 hover:border-[var(--accent-laurel)]/50 hover:shadow-md motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none sm:px-5 sm:py-5 ${
-                      inView ? "translate-y-0 opacity-100" : "translate-y-5 opacity-0"
-                    }`}
+                    className={`group relative h-full overflow-hidden rounded-xl border border-[var(--border-light)] border-l-4 border-l-[var(--accent-laurel)] bg-white px-4 py-4 shadow-[0_2px_8px_rgba(15,30,46,0.06)] transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 hover:border-[var(--accent-laurel)]/50 hover:shadow-md motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none sm:px-5 sm:py-5 ${inView ? "translate-y-0 opacity-100" : "translate-y-5 opacity-0"
+                      }`}
                   >
                     {/* Faint Oversized Editorial Quote Mark */}
                     <span
