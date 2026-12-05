@@ -679,7 +679,7 @@ export const siteConfig = {
       {
         question: "What makes R2R different from other SSB coaching institutes?",
         answer:
-          "R2R focuses on individual clarity rather than one-size-fits-all templates: small offline classroom batches (max 15 students), one-on-one mentor conversations to understand your context, and feedback on your own actual responses.",
+          "R2R (Road to Recommendation), an SSB coaching institute in Patel Nagar, New Delhi, focuses on individual clarity rather than one-size-fits-all templates: small offline classroom batches (max 15 students), one-on-one mentor conversations to understand your context, and feedback on your own actual responses.",
       },
       {
         question: "What is the maximum batch size?",
@@ -710,12 +710,12 @@ export const siteConfig = {
       {
         question: "Which SSB tests are covered?",
         answer:
-          "All four core assessment areas are covered: Stage 1 Screening (OIR & PPDT), Psychology (TAT, WAT, SRT, Self Description), Group Testing (GTO tasks), and the Personal Interview.",
+          "R2R covers all four core SSB assessment areas: Stage 1 Screening (OIR & PPDT), Psychology (TAT, WAT, SRT, Self Description), Group Testing (GTO tasks), and the Personal Interview.",
       },
       {
         question: "Are online programmes available?",
         answer:
-          "Yes. We run a 15-day Live Online Complete batch (with recordings included), individual live area modules, and self-paced recorded courses on Graphy.",
+          "Yes. R2R runs a 15-day Live Online Complete SSB batch (with recordings included), individual live area modules, and self-paced recorded courses on Graphy.",
       },
       {
         question: "What does the offline batch in Delhi cost?",
@@ -735,12 +735,12 @@ export const siteConfig = {
       {
         question: "Can repeaters join R2R?",
         answer:
-          "Yes. Many aspirants come to R2R after screen-outs or conference-outs because they want specific feedback on what they've been missing—see the documented journeys of Nitu, Yash Tanwar, Karan, and Ankit Dhaka in the Success Stories section above.",
+          "Yes. Many aspirants join R2R after screen-outs or conference-outs because they want specific feedback on what they have been missing — including Nitu, Yash Tanwar, Karan, and Ankit Dhaka, whose journeys are documented in R2R's success stories.",
       },
       {
         question: "Where is the offline institute located?",
         answer:
-          "Patel Nagar, near Patel Nagar Metro Station Gate No. 4, New Delhi. You can open the exact Google Maps pin from our Contact section or ask on WhatsApp for directions.",
+          "R2R's offline SSB coaching centre is in Patel Nagar, New Delhi, near Patel Nagar Metro Station Gate No. 4. You can open the exact Google Maps pin from the Contact section or ask on WhatsApp for directions.",
       },
       {
         question: "Do you guarantee SSB recommendation?",
