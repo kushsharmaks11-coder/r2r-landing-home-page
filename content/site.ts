@@ -242,7 +242,7 @@ export const siteConfig = {
 
   programmesSection: {
     eyebrow: "Find Your Path & Programmes",
-    headline: "Choose your batch. Fees upfront.",
+    headline: "Choose your SSB batch: Delhi or live online.",
     subheadline:
       "Select your current stage to highlight the best starting point—all programmes and fees stay visible below.",
     personas: [
@@ -475,7 +475,7 @@ export const siteConfig = {
   },
 
   storiesSection: {
-    eyebrow: "Signature Stories",
+    eyebrow: "SSB Success Stories",
     headline: "Real aspirants. Real journeys.",
     subheadline: "Tap any story to read the full journey.",
     blogUrl: "https://r2rssb.com/blog/",
@@ -555,7 +555,7 @@ export const siteConfig = {
 
   mentorsSection: {
     eyebrow: "Meet Our Mentors",
-    headline: "Mentors who've sat where you're sitting.",
+    headline: "SSB mentors who've sat where you're sitting.",
     subheadline:
       "Guidance from recommended candidates who remember what the testing hall feels like.",
     /** TODO: OWNER CONTENT — optional 60-second YouTube intro video ID from Shashank Rai (hidden when null) */
@@ -676,7 +676,7 @@ export const siteConfig = {
   },
 
   faqSection: {
-    eyebrow: "Common Questions",
+    eyebrow: "SSB Coaching FAQs",
     headline: "Clear answers before you reach out.",
     items: [
       {
