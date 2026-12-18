@@ -756,9 +756,9 @@ export const siteConfig = {
 
   finalCta: {
     eyebrow: "Take the first step",
-    headline: "Walk in knowing what to fix.",
+    headline: "Ready to start your SSB preparation?",
     support:
-      "Say hi on WhatsApp. We'll understand where you are and set up a call with a mentor.",
+      "Message us on WhatsApp or call for batch dates, fees, and which format fits you.",
     primaryCtaLabel: "Connect with us",
     secondaryCtaLabel: "Explore Programmes",
   },
