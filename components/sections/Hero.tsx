@@ -5,9 +5,11 @@ import { Container } from "@/components/shared/Container";
 import { WhatsAppCTA } from "@/components/shared/WhatsAppCTA";
 
 export function Hero() {
-  const onlineUpcoming = isBatchDateUpcoming(
-    siteConfig.programmesSection.liveOnlineComplete.nextBatch.isoDate
-  );
+  const { offlineComplete, liveOnlineComplete } = siteConfig.programmesSection;
+  const offlineUpcoming = isBatchDateUpcoming(offlineComplete.nextBatch.isoDate);
+  const onlineUpcoming = isBatchDateUpcoming(liveOnlineComplete.nextBatch.isoDate);
+  const offlineShort = offlineComplete.nextBatch.displayLabel.replace(" 2026", "");
+  const onlineShort = liveOnlineComplete.nextBatch.displayLabel.replace(" 2026", "");
 
   return (
     <section
@@ -101,7 +103,9 @@ export function Hero() {
               {/* Compact mobile corner badge (no Max 15 repetition, >=13px) */}
               <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#09131D]/85 via-[#09131D]/30 to-transparent p-3 sm:hidden">
                 <span className="inline-flex items-center rounded-md bg-[#0F1E2E]/90 px-2.5 py-1 text-[13px] font-medium text-white backdrop-blur-sm">
-                  Patel Nagar, Delhi · Next online batch 4 Dec
+                  Patel Nagar, Delhi
+                  {offlineUpcoming ? ` · Offline ${offlineShort}` : ""}
+                  {onlineUpcoming ? ` · Online ${onlineShort}` : ""}
                 </span>
               </div>
             </div>
@@ -114,11 +118,13 @@ export function Hero() {
               />
               <div className="text-[13px] leading-tight">
                 <p className="font-semibold text-[var(--ink-navy)]">
-                  Patel Nagar, Delhi · Real classroom
+                  {offlineUpcoming
+                    ? `Patel Nagar, Delhi · Offline batch ${offlineShort}`
+                    : "Patel Nagar, Delhi · Real classroom"}
                 </p>
                 <p className="mt-0.5 text-[13px] text-[var(--ink-muted)]">
                   {onlineUpcoming
-                    ? "Next online batch 4 Dec · 1:1 reviews"
+                    ? `Next online batch ${onlineShort} · 1:1 reviews`
                     : "Individual mentoring · 1:1 response reviews"}
                 </p>
               </div>

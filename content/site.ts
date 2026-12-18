@@ -25,6 +25,8 @@ export const siteConfig = {
     foundingYearLabel: "Teaching since 2019",
     // [TO CONFIRM] Ask R2R for exact founding year & SVG logo
     logoUrl: "/images/r2r-logo.png",
+    // 160px copy for the navbar/footer (shown at 40px); the 300px original stays for Schema
+    logoSmallUrl: "/images/r2r-logo-160.png",
     siteUrl: "https://r2rssb.com",
     graphyBaseUrl: "https://r2rssb.graphy.com",
   },
@@ -65,14 +67,15 @@ export const siteConfig = {
   hero: {
     eyebrow: "Where Every Student Matters",
     headline: "SSB rejects scripts. It selects you.",
-    subheadline: "Small batches. 1:1 feedback on your responses.",
+    subheadline:
+      "SSB coaching for NDA, CDS, AFCAT, Coast Guard and JAG aspirants: small offline batches in Patel Nagar, Delhi, and live online classes.",
     primaryCtaLabel: "Connect with us",
     secondaryCtaLabel: "Explore Programmes",
     /** [TO CONFIRM] Confirm with R2R that the first WhatsApp chat/call is free */
     microReassurance: "Free first conversation · No obligation",
     microReassuranceConfirmed: false,
     image: {
-      src: "/images/hero-classroom.webp",
+      src: "/images/hero-classroom-800.webp",
       alt: "Small SSB classroom batch of seven aspirants seated at desks listening to a mentor beside a whiteboard on personality development factors at R2R Delhi",
       width: 1200,
       height: 800,
@@ -291,8 +294,8 @@ export const siteConfig = {
       batchCap: "Max 15 students per batch (offline cap)",
       /** Config-driven: 16 Oct 2026 has passed; page automatically shows fallback when date is past or null */
       nextBatch: {
-        isoDate: null,
-        displayLabel: "",
+        isoDate: "2026-12-19",
+        displayLabel: "19 Dec 2026",
         fallbackLabel: "New batch dates announced soon. Ask us on WhatsApp.",
       } satisfies BatchDateConfig,
       location: "Patel Nagar, near Patel Nagar Metro Station Gate No. 4, New Delhi",
@@ -324,8 +327,8 @@ export const siteConfig = {
       delivery: "Live sessions + recordings available",
       seatPolicy: "Strictly limited seats for focused attention (no fixed numeric cap)",
       nextBatch: {
-        isoDate: "2026-12-04",
-        displayLabel: "4 Dec 2026",
+        isoDate: "2026-12-23",
+        displayLabel: "23 Dec 2026",
         fallbackLabel: "New batch dates announced soon. Ask us on WhatsApp.",
         /** TODO: OWNER CONTENT — optional live seats left text (e.g. "6 seats left"); null hides counter */
         seatsLeft: null as string | null,
@@ -357,8 +360,8 @@ export const siteConfig = {
         { slot: "7:00 – 9:00 PM", area: "Screening" },
         { slot: "9:00 – 11:00 PM", area: "Psychology" },
       ],
-      enrolUrl:
-        "https://r2rssb.graphy.com/courses/Live-Complete-SSB-Preparation-4th-Dec-2026-6b09792874fec5080f6d4772",
+      /** TODO: OWNER CONTENT — replace with direct 23 Dec 2026 Graphy course URL when published */
+      enrolUrl: "https://r2rssb.graphy.com/s/store",
       ctaLabel: "Enrol on Graphy",
       secondaryChatLabel: "Have questions? Chat with us",
       whatsappMessage: "Hi, I have a question about the Live Online Complete SSB Batch.",

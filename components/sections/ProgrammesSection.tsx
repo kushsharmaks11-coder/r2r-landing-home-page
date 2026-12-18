@@ -82,6 +82,7 @@ export function ProgrammesSection() {
   const { eyebrow, headline, offlineComplete, liveOnlineComplete } = siteConfig.programmesSection;
   const [mobileBatch, setMobileBatch] = useState<"offline" | "online">("offline");
 
+  const offlineDateActive = isBatchDateUpcoming(offlineComplete.nextBatch.isoDate);
   const onlineDateActive = isBatchDateUpcoming(liveOnlineComplete.nextBatch.isoDate);
 
   return (
@@ -150,9 +151,16 @@ export function ProgrammesSection() {
             />
             <div>
               <div className="-mx-5 -mt-5 mb-4 border-b border-[#175e31]/15 bg-gradient-to-r from-[#e8f3ec] via-[#f0f7f2] to-[#faf7f0] px-5 pb-4 pt-6 sm:-mx-7 sm:-mt-7 sm:px-7 sm:pt-7">
-                <span className="inline-flex rounded-full bg-white px-3 py-1 text-[13px] font-semibold text-[var(--accent-laurel)] shadow-xs">
-                  {offlineComplete.badge}
-                </span>
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="inline-flex rounded-full bg-white px-3 py-1 text-[13px] font-semibold text-[var(--accent-laurel)] shadow-xs">
+                    {offlineComplete.badge}
+                  </span>
+                  {offlineDateActive ? (
+                    <span className="inline-flex rounded-full bg-[var(--accent-laurel)] px-3 py-1 text-[13px] font-semibold text-white">
+                      Starts {offlineComplete.nextBatch.displayLabel}
+                    </span>
+                  ) : null}
+                </div>
 
                 <h3 className="mt-3 font-serif-display text-2xl font-semibold text-[var(--ink-navy)]">
                   {offlineComplete.title}
