@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { Play } from "lucide-react";
+import { ArrowUpRight, Play } from "lucide-react";
 import { siteConfig } from "@/content/site";
 import { Container } from "@/components/shared/Container";
 import { Reveal } from "@/components/shared/MotionPrimitives";
@@ -66,7 +66,7 @@ function FounderVideoSlot({ videoId, title }: { videoId: string; title: string }
 }
 
 export function MentorsSection() {
-  const { eyebrow, headline, founderVideo, mentors } = siteConfig.mentorsSection;
+  const { eyebrow, headline, mentorsUrl, founderVideo, mentors } = siteConfig.mentorsSection;
 
   return (
     <section
@@ -75,17 +75,29 @@ export function MentorsSection() {
       className="r2r-paper-mesh relative overflow-hidden bg-[var(--bg-paper)] py-9 md:py-20"
     >
       <Container className="relative z-10">
-        <Reveal className="max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-laurel)]">
-            {eyebrow}
-          </p>
-          {/* SEO: this h2 must stay ABOVE FounderVideoSlot, which contains an h3 */}
-          <h2
-            id="mentors-heading"
-            className="mt-2.5 font-serif-display text-[1.625rem] font-semibold leading-[1.18] tracking-[-0.015em] text-[var(--ink-navy)] sm:text-[2.375rem]"
+        <Reveal className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div className="max-w-3xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--accent-laurel)]">
+              {eyebrow}
+            </p>
+            {/* SEO: this h2 must stay ABOVE FounderVideoSlot, which contains an h3 */}
+            <h2
+              id="mentors-heading"
+              className="mt-2.5 font-serif-display text-[1.625rem] font-semibold leading-[1.18] tracking-[-0.015em] text-[var(--ink-navy)] sm:text-[2.375rem]"
+            >
+              {headline}
+            </h2>
+          </div>
+
+          <a
+            href={mentorsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden min-h-[44px] shrink-0 items-center gap-2 self-start rounded-lg border border-[var(--border-light)] bg-white px-4 py-2 text-sm font-semibold text-[var(--ink-navy)] shadow-xs transition-colors hover:border-[var(--accent-laurel)] hover:text-[var(--accent-laurel)] md:inline-flex md:self-auto"
           >
-            {headline}
-          </h2>
+            <span>Read more about our mentors</span>
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </a>
         </Reveal>
 
         {/* Optional 60s Founder Video Slot (hidden unless founderVideo.videoId is set) */}
@@ -149,6 +161,19 @@ export function MentorsSection() {
             </article>
           ))}
         </SwipeCarousel>
+
+        {/* Mobile "Read more about our mentors" link */}
+        <div className="mt-5 flex justify-center md:hidden">
+          <a
+            href={mentorsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-[var(--border-light)] bg-white px-5 py-2.5 text-sm font-semibold text-[var(--ink-navy)] shadow-xs transition-colors hover:border-[var(--accent-laurel)] hover:text-[var(--accent-laurel)]"
+          >
+            <span>Read more about our mentors</span>
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </a>
+        </div>
       </Container>
     </section>
   );

@@ -558,6 +558,7 @@ export const siteConfig = {
     headline: "SSB mentors who've sat where you're sitting.",
     subheadline:
       "Guidance from recommended candidates who remember what the testing hall feels like.",
+    mentorsUrl: "https://r2rssb.graphy.com/s/pages/about-mentors#p1",
     /** TODO: OWNER CONTENT — optional 60-second YouTube intro video ID from Shashank Rai (hidden when null) */
     founderVideo: {
       videoId: null as string | null,
