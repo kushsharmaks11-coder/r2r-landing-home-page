@@ -13,7 +13,6 @@ export function FaqSection() {
   const { eyebrow, headline, items } = siteConfig.faqSection;
   const [showAll, setShowAll] = useState(false);
 
-  const visibleItems = showAll ? items : items.slice(0, INITIAL_FAQ_COUNT);
   const hasMore = items.length > INITIAL_FAQ_COUNT;
 
   return (
@@ -43,10 +42,12 @@ export function FaqSection() {
 
           <div className="lg:col-span-8">
             <div className="divide-y divide-[var(--border-light)] rounded-2xl border border-[var(--border-light)] bg-white">
-              {visibleItems.map((item) => (
+              {items.map((item, idx) => (
                 <details
                   key={item.question}
-                  className="r2r-faq group px-5 py-1 sm:px-6"
+                  className={`r2r-faq group px-5 py-1 sm:px-6 ${
+                    !showAll && idx >= INITIAL_FAQ_COUNT ? "hidden" : ""
+                  }`}
                   onToggle={(e) => {
                     if ((e.currentTarget as HTMLDetailsElement).open) {
                       trackEvent("faq_open", { location: "faq", question: item.question });

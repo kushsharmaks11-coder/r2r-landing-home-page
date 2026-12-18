@@ -37,7 +37,7 @@ export function Hero() {
         <div className="grid items-center gap-4 sm:gap-8 lg:grid-cols-12 lg:gap-12">
           {/* Dominant Copy Column */}
           <div className="lg:col-span-6">
-            <p className="inline-flex items-center gap-2 rounded-full border border-[var(--accent-laurel)]/15 bg-[var(--accent-laurel-soft)] px-3 py-1 text-xs font-semibold uppercase tracking-[0.1em] text-[var(--accent-laurel)]">
+            <p className="hidden items-center gap-2 rounded-full border border-[var(--accent-laurel)]/15 bg-[var(--accent-laurel-soft)] px-3 py-1 text-xs font-semibold uppercase tracking-[0.1em] text-[var(--accent-laurel)] sm:inline-flex">
               {siteConfig.hero.eyebrow}
             </p>
 
@@ -49,11 +49,11 @@ export function Hero() {
                 SSB Coaching in Delhi &amp; Online
               </span>{" "}
               <span className="font-extrabold text-[var(--ink-navy)]">SSB</span> rejects{" "}
-              <mark className="inline-block rounded-md bg-[#F4E7C5] px-2 py-0.5 font-extrabold text-[var(--ink-navy)]">
+              <mark className="inline-block rounded-md bg-[#F4E7C5] px-2 py-0.5 font-extrabold text-[var(--accent-laurel-hover)]">
                 scripts
               </mark>
               . It selects{" "}
-              <span className="inline-block rounded-lg bg-[var(--accent-laurel)] px-2.5 py-0.5 font-extrabold text-white shadow-xs">
+              <span className="inline-block rounded-md bg-[var(--accent-laurel-soft)] px-2 py-0.5 font-extrabold text-[var(--accent-laurel-hover)] underline decoration-[var(--accent-gold)] decoration-2 underline-offset-4">
                 you
               </span>
               .
