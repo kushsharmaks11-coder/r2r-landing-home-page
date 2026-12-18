@@ -49,11 +49,9 @@ export function Hero() {
                 SSB Coaching in Delhi &amp; Online
               </span>{" "}
               <span className="font-extrabold text-[var(--ink-navy)]">SSB</span> rejects{" "}
-              <mark className="inline-block rounded-md bg-[#F4E7C5] px-2 py-0.5 font-extrabold text-[var(--accent-laurel-hover)]">
-                scripts
-              </mark>
-              . It selects{" "}
-              <span className="inline-block rounded-md bg-[var(--accent-laurel-soft)] px-2 py-0.5 font-extrabold text-[var(--accent-laurel-hover)] underline decoration-[var(--accent-gold)] decoration-2 underline-offset-4">
+              <span className="font-extrabold text-[var(--accent-laurel-hover)]">scripts</span>. It
+              selects{" "}
+              <span className="font-extrabold text-[var(--accent-laurel-hover)] underline decoration-[var(--accent-gold)] decoration-2 underline-offset-4">
                 you
               </span>
               .
