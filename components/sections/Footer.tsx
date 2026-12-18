@@ -16,7 +16,7 @@ export function Footer() {
           <div className="lg:col-span-4">
             <div className="flex items-center gap-3">
               <Image
-                src={siteConfig.brand.logoUrl}
+                src={siteConfig.brand.logoSmallUrl}
                 alt="R2R — Road to Recommendation badge"
                 width={44}
                 height={44}
@@ -41,8 +41,11 @@ export function Footer() {
                 href={siteConfig.contact.socials.youtube}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[44px] items-center gap-1 rounded-md border border-[var(--border-dark)] px-3.5 py-2 text-white hover:bg-white/10"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-md border border-[var(--border-dark)] px-3.5 py-2 text-white hover:bg-white/10"
               >
+                <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0 fill-[#FF0000]" aria-hidden="true">
+                  <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z" />
+                </svg>
                 <span>YouTube</span>
                 <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
@@ -50,8 +53,13 @@ export function Footer() {
                 href={siteConfig.contact.socials.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[44px] items-center gap-1 rounded-md border border-[var(--border-dark)] px-3.5 py-2 text-white hover:bg-white/10"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-md border border-[var(--border-dark)] px-3.5 py-2 text-white hover:bg-white/10"
               >
+                <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0 fill-none stroke-[#E4405F] stroke-[2]" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" className="fill-[#E4405F] stroke-none" />
+                </svg>
                 <span>Instagram</span>
                 <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
@@ -59,8 +67,11 @@ export function Footer() {
                 href={siteConfig.contact.socials.telegram}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[44px] items-center gap-1 rounded-md border border-[var(--border-dark)] px-3.5 py-2 text-white hover:bg-white/10"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-md border border-[var(--border-dark)] px-3.5 py-2 text-white hover:bg-white/10"
               >
+                <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0 fill-[#26A5E4]" aria-hidden="true">
+                  <path d="M12 0a12 12 0 1 0 12 12A12 12 0 0 0 12 0Zm5.8 8.2-2 9.4c-.1.7-.5.8-1.1.5l-3-2.2-1.4 1.4a.8.8 0 0 1-.6.3l.2-3 5.5-5c.2-.2-.1-.3-.4-.1l-6.8 4.3-2.9-.9c-.6-.2-.6-.6.1-.9l11.4-4.4c.5-.2 1 .1.8.9Z" />
+                </svg>
                 <span>Telegram</span>
                 <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
               </a>

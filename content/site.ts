@@ -790,11 +790,6 @@ export const siteConfig = {
       { label: "Offline Complete Batch (Delhi)", href: "#programmes", external: false },
       { label: "Live Online Complete Batch", href: "#programmes", external: false },
       { label: "Individual & Recorded Courses", href: "https://r2rssb.graphy.com/s/store", external: true },
-      {
-        label: "Free SSB Workshop (5 Days)",
-        href: "https://r2rssb.graphy.com/courses/Free-SSB-workshop---5-days-live-sessions-67fcd095bdfd8e1efdb18506",
-        external: true,
-      },
     ],
     legalLinks: [
       { label: "Privacy Policy", href: "https://r2rssb.graphy.com/privacypolicy" },
