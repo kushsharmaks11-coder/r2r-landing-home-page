@@ -51,9 +51,7 @@ export function Hero() {
               <span className="font-extrabold text-[var(--ink-navy)]">SSB</span> rejects{" "}
               <span className="font-extrabold text-[var(--accent-laurel-hover)]">scripts</span>. It
               selects{" "}
-              <span className="font-extrabold text-[var(--accent-laurel-hover)] underline decoration-[var(--accent-gold)] decoration-2 underline-offset-4">
-                you
-              </span>
+              <span className="font-extrabold text-[var(--accent-laurel-hover)]">you</span>
               .
             </h1>
 
