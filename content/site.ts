@@ -335,7 +335,7 @@ export const siteConfig = {
       },
       /** Confirmed by R2R: ₹12,037 all-inclusive (incl. GST & internet charges) */
       pricing: {
-        price: 12037,
+        price: 12000,
         listPrice: 14999,
         gstInclusive: true,
         priceNote: "Incl. GST & internet charges",
@@ -693,7 +693,7 @@ export const siteConfig = {
       {
         question: "How much does the Live Online Complete batch cost?",
         answer:
-          "The Live Online Complete SSB Batch is ₹12,037 (all-inclusive, including GST and internet charges; list price ₹14,999). It runs for 15 days with live classes, recordings, and 5 bundled courses. Individual live modules start at ₹1,280 (provisional GST-inclusive).",
+          "The Live Online Complete SSB Batch is ₹12,000 (all-inclusive, including GST and internet charges; list price ₹14,999). It runs for 15 days with live classes, recordings, and 5 bundled courses. Individual live modules start at ₹1,280 (provisional GST-inclusive).",
       },
       {
         question: "Can I join just one area, like Personal Interview or GTO?",

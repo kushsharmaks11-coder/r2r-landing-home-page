@@ -39,7 +39,7 @@ function buildStructuredData() {
         logo: `${siteConfig.brand.siteUrl}${siteConfig.brand.logoUrl}`,
         image: `${siteConfig.brand.siteUrl}/images/hero-classroom.webp`,
         telephone: "+91-7484058164",
-        priceRange: "₹12,037 - ₹18,000",
+        priceRange: "₹12,000 - ₹18,000",
         hasMap: siteConfig.contact.googleMapsUrl,
         areaServed: [
           { "@type": "City", name: "New Delhi" },
