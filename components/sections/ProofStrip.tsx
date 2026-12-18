@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import { ArrowUpRight, Check } from "lucide-react";
 import { siteConfig } from "@/content/site";
 import { RECOMMENDATIONS_TICKER } from "@/data/recommendations";
@@ -67,10 +68,10 @@ export function ProofStrip() {
         </div>
       </Container>
 
-      {/* 8.1 Recommendations Ticker (thin strip directly under stats band) */}
+      {/* 8.1 Recommendations Ticker (thin strip with 28px candidate photos directly under stats band) */}
       {showTicker ? (
         <div
-          className="r2r-marquee-wrap relative flex h-[42px] items-center overflow-hidden border-t border-[var(--border-dark)] bg-[#09131d]/70"
+          className="r2r-marquee-wrap relative flex h-[48px] items-center overflow-hidden border-t border-[var(--border-dark)] bg-[#09131d]/75"
           data-paused={tapPaused ? "true" : "false"}
           onClick={handleTickerTap}
         >
@@ -87,28 +88,38 @@ export function ProofStrip() {
             {[0, 1].map((dupIdx) => (
               <div
                 key={dupIdx}
-                className={`flex items-center gap-6 px-3 ${dupIdx === 1 ? "r2r-marquee-dup" : ""}`}
+                className={`flex items-center gap-3.5 px-2 ${dupIdx === 1 ? "r2r-marquee-dup" : ""}`}
               >
                 {RECOMMENDATIONS_TICKER.map((rec) => (
                   <span
                     key={`${dupIdx}-${rec.name}`}
-                    className="inline-flex items-center gap-1.5 text-sm text-slate-300"
+                    className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] py-1 pl-1 pr-3 text-sm text-slate-300"
                   >
+                    {rec.photo ? (
+                      <Image
+                        src={rec.photo}
+                        alt=""
+                        width={28}
+                        height={28}
+                        loading="lazy"
+                        className={`h-7 w-7 shrink-0 rounded-full border border-white/20 object-cover ${
+                          rec.photoPosition ?? "object-top"
+                        }`}
+                      />
+                    ) : null}
                     <Check
                       className="h-3.5 w-3.5 shrink-0 text-emerald-400"
                       aria-hidden="true"
                     />
-                    <span className="font-medium text-emerald-300">Recommended</span>
+                    <span className="font-semibold text-white">{rec.name}</span>
                     {rec.board ? (
                       <>
                         <span className="text-slate-500">·</span>
-                        <span>{rec.board}</span>
+                        <span className="font-medium text-emerald-300">{rec.board}</span>
                       </>
                     ) : null}
                     <span className="text-slate-500">·</span>
                     <span>{rec.entry}</span>
-                    <span className="text-slate-500">·</span>
-                    <span className="font-semibold text-white">{rec.name}</span>
                   </span>
                 ))}
               </div>
