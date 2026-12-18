@@ -20,6 +20,15 @@ function buildStructuredData() {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "@id": `${siteConfig.brand.siteUrl}/#website`,
+        url: siteConfig.brand.siteUrl,
+        name: "R2R — Road to Recommendation",
+        alternateName: ["Road to Recommendation", "R2R SSB"],
+        inLanguage: "en-IN",
+        publisher: { "@id": orgId },
+      },
+      {
         "@type": ["EducationalOrganization", "LocalBusiness"],
         "@id": orgId,
         name: siteConfig.brand.name,

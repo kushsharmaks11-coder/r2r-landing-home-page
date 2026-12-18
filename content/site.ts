@@ -483,7 +483,7 @@ export const siteConfig = {
     featured: [
       {
         name: "Ayush Tomar",
-        photo: "/images/story-ayush-tomar.jpg" as string | null,
+        photo: "/images/story-ayush-tomar-720.webp" as string | null,
         photoAlt: "Ayush Tomar in SSB chest number bib after recommendation" as string | null,
         photoPosition: "object-[50%_28%]",
         boardNumber: "31" as string | null,
@@ -496,7 +496,7 @@ export const siteConfig = {
       },
       {
         name: "Ankit Dhaka",
-        photo: "/images/story-ankit-dhaka.jpg" as string | null,
+        photo: "/images/story-ankit-dhaka-720.webp" as string | null,
         photoAlt: "Ankit Dhaka in SSB chest number bib after recommendation" as string | null,
         photoPosition: "object-top",
         boardNumber: "11" as string | null,
@@ -509,7 +509,7 @@ export const siteConfig = {
       },
       {
         name: "Gaurav Sharma",
-        photo: "/images/story-gaurav-sharma.webp" as string | null,
+        photo: "/images/story-gaurav-sharma-720.webp" as string | null,
         photoAlt: "Gaurav Sharma at 32 SSB after recommendation" as string | null,
         photoPosition: "object-[26%_22%]",
         boardNumber: "32" as string | null,

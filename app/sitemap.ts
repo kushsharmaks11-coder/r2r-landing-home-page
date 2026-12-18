@@ -1,3 +1,6 @@
+// Required by the static export (output: "export")
+export const dynamic = "force-static";
+
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/content/site";
 

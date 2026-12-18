@@ -136,7 +136,7 @@ export function Navbar() {
               className="flex min-h-[44px] items-center gap-2.5 rounded-md py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-laurel)]"
             >
               <Image
-                src={siteConfig.brand.logoUrl}
+                src={siteConfig.brand.logoSmallUrl}
                 alt="R2R — Road to Recommendation badge logo"
                 width={40}
                 height={40}

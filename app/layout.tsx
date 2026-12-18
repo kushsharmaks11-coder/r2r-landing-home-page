@@ -43,9 +43,9 @@ export const metadata: Metadata = {
       "Small offline batches, one-on-one mentor interaction, and honest feedback on your own SSB responses across Screening, Psychology, GTO, and Interview.",
     images: [
       {
-        url: "/images/hero-classroom.webp",
-        width: 1600,
-        height: 1067,
+        url: "/images/og-image.jpg",
+        width: 1200,
+        height: 630,
         alt: siteConfig.hero.image.alt,
       },
     ],
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     title: "R2R (Road to Recommendation) — SSB Preparation",
     description:
       "Your SSB journey is personal. Your preparation should be too. Capped offline batches in Delhi and live online mentoring.",
-    images: ["/images/hero-classroom.webp"],
+    images: ["/images/og-image.jpg"],
   },
 };
 
